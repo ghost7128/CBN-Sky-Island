@@ -1,0 +1,3256 @@
+# Simplified Chinese translation for CBN_Sky_Island
+msgid ""
+msgstr ""
+"Project-Id-Version: CBN_Sky_Island\n"
+"POT-Creation-Date: 2026-11-22 16:11+0300\n"
+"PO-Revision-Date: 2026-12-30 16:15+0800\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ./construction_missions.json
+msgid "Sky Island Basement Construction"
+msgstr "浮空岛地下室建造"
+
+#. ~ Description for mission 'Sky Island Basement Construction'
+#: ./construction_missions.json
+msgid "Construct a basement level on your sky island."
+msgstr "在你的浮空岛上建造一层地下室。"
+
+#: ./construction_missions.json
+msgid "Sky Island Expansion 1"
+msgstr "浮空岛扩建 1"
+
+#. ~ Description for mission 'Sky Island Expansion 1'
+#: ./construction_missions.json
+msgid "Expand your basement with cross-shaped corridors and a central room with skylight."
+msgstr "扩建地下室，增添十字形走廊和带天窗的中央大厅。"
+
+#: ./construction_missions.json
+msgid "Sky Island Expansion 2"
+msgstr "浮空岛扩建 2"
+
+#. ~ Description for mission 'Sky Island Expansion 2'
+#: ./construction_missions.json
+msgid "Further expand your basement corridors."
+msgstr "进一步扩建你的地下室走廊。"
+
+#: ./construction_missions.json
+msgid "Sky Island Expansion 3"
+msgstr "浮空岛扩建 3"
+
+#. ~ Description for mission 'Sky Island Expansion 3'
+#: ./construction_missions.json
+msgid "Expand your basement with a larger central room."
+msgstr "扩建地下室，打造更大的中央大厅。"
+
+#: ./construction_missions.json
+msgid "Sky Island Expansion 4"
+msgstr "浮空岛扩建 4"
+
+#. ~ Description for mission 'Sky Island Expansion 4'
+#: ./construction_missions.json
+msgid "Complete your basement expansion with maximum size."
+msgstr "将地下室扩建至最大规模。"
+
+#: ./constructions.json
+msgid "Warp floor into wood floor"
+msgstr "将地板跃迁为木地板"
+
+#: ./constructions.json
+msgid "Warp floor into worked stone floor"
+msgstr "将地板跃迁为加工石地板"
+
+#: ./constructions.json
+msgid "Warp floor into fine sand"
+msgstr "将地板跃迁为细沙"
+
+#: ./constructions.json
+msgid "Warp: Build Autodoc (copyplate)"
+msgstr "跃迁：建造自动手术台（复制板）"
+
+#: ./constructions.json
+msgid "Warp: Build Autodoc Couch (copyplate)"
+msgstr "跃迁：建造自动手术床（复制板）"
+
+#: ./constructions.json
+msgid "Warp: Build Nanofabricator Body (copyplate)"
+msgstr "跃迁：建造纳米制造机机体（复制板）"
+
+#: ./constructions.json
+msgid "Warp: Build Nanofabricator Control Panel (copyplate)"
+msgstr "跃迁：建造纳米制造机控制面板（复制板）"
+
+#: ./constructions.json
+msgid "Warp: Build CVD Machine Body (copyplate)"
+msgstr "跃迁：建造CVD气相沉积机机体（复制板）"
+
+#: ./constructions.json
+msgid "Warp: Build CVD Control Panel (copyplate)"
+msgstr "跃迁：建造CVD控制面板（复制板）"
+
+#: ./effects.json
+msgid "Resurrection Sickness"
+msgstr "复活虚弱"
+
+#. ~ desc of effect 'skyisland_resurrection_sickness'
+#: ./effects.json
+msgid "Your body is recovering from death. Your limbs are being forcibly stabilized by mysterious energies."
+msgstr "你的身体正在从死亡中恢复。神秘的能量正强行稳定你的四肢。"
+
+#. ~ Miss message for effect(s) 'Resurrection Sickness'.
+#: ./effects.json
+msgid "You feel your body forcibly reconstructing itself!"
+msgstr "你感觉身体正在被强行重构！"
+
+#. ~ Decay message for effect(s) 'Resurrection Sickness'.
+#: ./effects.json
+msgid "Your body has stabilized."
+msgstr "你的身体已经稳定下来。"
+
+#: ./effects.json
+msgid "Warp Stability"
+msgstr "跃迁稳定"
+
+#: ./effects.json ./warp_sickness.lua
+msgid "Warp Sickness"
+msgstr "跃迁病"
+
+#: ./effects.json ./warp_sickness.lua
+msgid "Warp Nausea"
+msgstr "跃迁恶心"
+
+#: ./effects.json ./warp_sickness.lua
+msgid "Warp Debilitation"
+msgstr "跃迁衰弱"
+
+#: ./effects.json ./warp_sickness.lua
+msgid "Warp Necrosis"
+msgstr "跃迁坏死"
+
+#: ./effects.json
+msgid "Warp Disintegration!"
+msgstr "跃迁瓦解！"
+
+#. ~ desc of effect 'skyisland_warpsickness'
+#: ./effects.json
+msgid "You're fresh from your stay at your sanctuary island.  The intangible miasma of terra firma currently has no effect on you, and you feel fine.  This should last for several hours.  Stay too long, however, and you'll gradually begin to suffer ever-worsening debilitating effects."
+msgstr "你刚离开庇护浮岛，精力充沛。地面上无形的瘴气目前对你毫无影响，你感觉很好。这种状态能持续几个小时。但如果停留太久，你会逐渐开始承受愈发严重的虚弱效果。"
+
+#. ~ desc of effect 'skyisland_warpsickness'
+#: ./effects.json
+msgid "You've overstayed your time earthside.  It's getting hard to concentrate, there's a painful ringing in your ears, and your muscles sting and jolt.  Every action feels delayed.  You need to warp home to refresh yourself, or this is going to get worse.  Probably within just a few hours."
+msgstr "你在地面停留过久了。你开始难以集中注意力，耳边响起刺痛的耳鸣，肌肉一阵阵刺痛抽搐。每个动作都感觉迟缓。你需要跃迁回家休整，否则情况只会恶化——大概就在几小时之内。"
+
+#. ~ desc of effect 'skyisland_warpsickness'
+#: ./effects.json
+msgid "You've stayed earthside too long.  Your body aches and your senses are dulling.  Every step feels like you're walking through thick mud and breathing hot tar.  You should warp home as soon as you can, or this is only going to get worse."
+msgstr "你在地面待得太久了。浑身酸痛，感官迟钝。每迈一步都像在浓稠的泥浆中跋涉，每次呼吸都像在吸入滚烫的焦油。你必须尽快跃迁回家，否则状况只会越来越糟。"
+
+#. ~ desc of effect 'skyisland_warpsickness'
+#: ./effects.json
+msgid "You've stayed earthside WAY too long!  Your body barely responds and your senses are slush.  The world itself feels barbed and frayed, and the very air is like breathing fiberglass.  If you want to survive, you need to warp home as soon as possible."
+msgstr "你在地面停留的时间严重超标了！身体几乎不听使唤，感官糊成一团。整个世界仿佛布满倒刺、濒临撕裂，连呼吸空气都像吸入玻璃纤维。想活命的话，立刻跃迁回家。"
+
+#. ~ desc of effect 'skyisland_warpsickness'
+#: ./effects.json
+msgid "The very fabric of your being is unraveling!  You're in dire straits.  You need to get back to your sanctuary island NOW!"
+msgstr "你存在的根基正在瓦解！情况万分危急，你必须立刻返回庇护浮岛！"
+
+#. ~ desc of effect 'skyisland_warpsickness'
+#: ./effects.json
+msgid "You're going to die.  And if you weren't busy leaking blood out of every pore, you'd find a better way to emphasize just how badly you're dying.  Your only hope is to return home immediately."
+msgstr "你要死了。要不是你浑身毛孔都在往外渗血，你大概还能想出更好的词来形容自己死得有多惨。你唯一的希望就是立刻回家。"
+
+#: ./effects.json
+msgid "Disintegrating!"
+msgstr "正在瓦解！"
+
+#. ~ desc of effect 'skyisland_warpdisintegration'
+#: ./effects.json
+msgid "Prolonged warp is destroying you.  You're coming apart."
+msgstr "长时间的跃迁排斥正在摧毁你。你的身体正在解体。"
+
+#. ~ Apply message for effect(s) 'Disintegrating!'.
+#: ./effects.json
+msgid "You're being unmade!"
+msgstr "你正在被抹除！"
+
+#. ~ Remove message for effect(s) 'Disintegrating!'.
+#: ./effects.json
+msgid "The rending of the warp has finally abated.  You feel like you exist again."
+msgstr "跃迁的撕裂感终于平息了。你感觉自己重新完整地存在了。"
+
+#: ./effects.json
+msgid "Warp Cloak"
+msgstr "跃迁隐形"
+
+#. ~ desc of effect 'skyisland_warpcloak'
+#: ./effects.json
+msgid "You are invisible and incorporeal for a brief time. Now's your chance to get to cover. You also won't take fall damage."
+msgstr "你在短时间内处于隐形且无实体状态。趁现在赶紧找掩护。期间你也不会受到坠落伤害。"
+
+#. ~ Apply message for effect(s) 'Warp Cloak'.
+#: ./effects.json
+msgid "Warp energy envelops you!"
+msgstr "跃迁能量将你包裹！"
+
+#. ~ Remove message for effect(s) 'Warp Cloak'.
+#: ./effects.json
+msgid "You fully materialize. You're not invisible anymore!"
+msgstr "你完全凝实了。你不再隐形！"
+
+#. ~ Decay message for effect(s) 'Warp Cloak'.
+#: ./effects.json
+msgid "Your warpcloak is about to fade away."
+msgstr "你的跃迁隐形效果即将消散。"
+
+#: ./effects.json
+msgid "Warped Omniscience"
+msgstr "跃迁全知"
+
+#. ~ desc of effect 'skyisland_clairvoyance'
+#: ./effects.json
+msgid "Nothing escapes your sight."
+msgstr "没有什么能逃过你的视线。"
+
+#. ~ Apply message for effect(s) 'Warped Omniscience'.
+#: ./effects.json
+msgid "Your vision expands until you see everything."
+msgstr "你的视野不断扩展，直至洞悉一切。"
+
+#. ~ Remove message for effect(s) 'Warped Omniscience'.
+#: ./effects.json
+msgid "Your sight returns to normal."
+msgstr "你的视力恢复了正常。"
+
+#: ./furniture.json ./items.json
+msgid "warp obelisk"
+msgid_plural "warp obelisks"
+msgstr[0] "跃迁方尖碑"
+
+#. ~ Description for warp obelisk
+#: ./furniture.json
+msgid "A mysterious floating obelisk that pulses with otherworldly energy. You could examine it to initiate a warp expedition."
+msgstr "一座漂浮着的神秘方尖碑，正随着异界能量脉动。你可以调查它以发起一场跃迁远征。"
+
+#: ./furniture.json ./items.json
+msgid "return obelisk"
+msgid_plural "return obelisks"
+msgstr[0] "返程方尖碑"
+
+#. ~ Description for return obelisk
+#: ./furniture.json
+msgid "A mysterious obelisk that can teleport you back home. Examine it to return to the Sky Island."
+msgstr "一座能够将你传送回家的神秘方尖碑。调查它即可返回浮空岛。"
+
+#: ./furniture.json
+msgid "infinity tree"
+msgstr "无尽之树"
+
+#. ~ Description for infinity tree
+#: ./furniture.json
+msgid ""
+"Purple-blue shimmers sparkle around the leaves of this small sapling. New growth seems to spring up in seconds, as if in a timelapse, and yet there never seem to be too many branches. It's always in equilibrium. Its strange nature allows you to push it around like furniture.\n"
+"\n"
+"The power of this tree allows you to produce raw wooden items from material tokens via the crafting menu. Just one of these could last forever."
+msgstr ""
+"这棵小树苗的叶片周围闪烁着蓝紫色的微光。新的枝叶仿佛延时摄影般在几秒内抽出，却从未显得过于繁茂，始终保持着微妙的平衡。它奇异的特性使你可以像搬动家具一样推动它。\n"
+"\n"
+"这棵树的力量能让你在制作菜单中用材料代币生产原始木质物品。只需一棵便取之不尽。"
+
+#: ./furniture.json
+msgid "infinity stone"
+msgstr "无尽之石"
+
+#. ~ Description for infinity stone
+#: ./furniture.json
+msgid ""
+"Wisps of iridescent energy spark around this immense stone like miniature fireworks, leaving behind satisfying showers of pebbles. Clay and soil shift around its base, erupting in slow motion yet never overflowing.\n"
+"\n"
+"The power of this stone allows you to produce rocks and natural earthen items from material tokens via the crafting menu. Just one of these could last forever."
+msgstr ""
+"缕缕虹彩能量如微型烟花般在这块巨石周围迸发，留下一阵令人愉悦的碎石雨。黏土和泥土在石座四周如慢动作般涌动翻滚，却从不会溢出。\n"
+"\n"
+"这块石头的力量能让你在制作菜单中用材料代币生产岩石和天然土质物品。只需一块便取之不尽。"
+
+#: ./furniture.json
+msgid "infinity ore"
+msgstr "无尽矿石"
+
+#. ~ Description for infinity ore
+#: ./furniture.json
+msgid ""
+"A roiling, rattling mass of ever-churning metal. Flares of purple energy arc around the formless pile like electricity, and in their wake, thin metal rods and struts jut out before disappearing into the half-molten heap which never seems to grow or diminish. Its strange nature allows you to shift it around like furniture.\n"
+"\n"
+"The power of this ore allows you to produce raw and basic metal items from material tokens via the crafting menu. Just one of these could last forever."
+msgstr ""
+"一团不断翻涌、作响的金属块。紫色能量如电弧般在这堆无定形的金属周围跳跃，所过之处，细小的金属棒与支架探出，随后又消失在半熔融的矿堆中，总量似乎从未增减。它奇异的特性使你可以像搬动家具一样挪动它。\n"
+"\n"
+"这堆矿石的力量能让你在制作菜单中用材料代币生产原始与基础金属物品。只需一堆便取之不尽。"
+
+#: ./furniture.json ./heart.lua ./items.json
+msgid "Heart of the Island"
+msgid_plural "Heart of the Islands"
+msgstr[0] "浮空岛之心"
+
+#. ~ Description for Heart of the Island
+#: ./furniture.json
+msgid ""
+"A swirling, surreal statue of organic shapes carved from dark stone. In your head, a voice speaks faintly. Despite its massive size, it's surprisingly easy to move around the island.\n"
+"\n"
+"You can examine it to access services and upgrades."
+msgstr ""
+"一座由深色岩石雕刻而成的扭曲超现实雕像，充满了有机曲线。你的脑海中隐约回荡着一个声音。尽管体积庞大，它在岛上却出奇地容易移动。\n"
+"\n"
+"你可以调查它以使用各种服务和升级。"
+
+#: ./heart.lua
+msgid "Novice"
+msgstr "新手"
+
+#: ./heart.lua
+msgid "Adept"
+msgstr "熟练"
+
+#: ./heart.lua
+msgid "Master"
+msgstr "大师"
+
+#: ./heart.lua
+msgid "Casual"
+msgstr "休闲"
+
+#: ./heart.lua
+msgid ""
+"Warp pulses every 30 minutes.\n"
+"Warp sickness after 4 hours, disintegration after 6 hours.\n"
+"More relaxed time limits for activities and reaching the exit."
+msgstr ""
+"每 30 分钟触发一次跃迁脉冲。\n"
+"4 小时后出现跃迁病，6 小时后开始瓦解。\n"
+"活动及抵达撤离点的时间限制较为宽松。"
+
+#: ./heart.lua
+msgid "Normal"
+msgstr "普通"
+
+#: ./heart.lua
+msgid ""
+"Warp pulses every 15 minutes.\n"
+"Warp sickness after 2 hours, disintegration after 3 hours.\n"
+"The intended way to play."
+msgstr ""
+"每 15 分钟触发一次跃迁脉冲。\n"
+"2 小时后出现跃迁病，3 小时后开始瓦解。\n"
+"推荐的标准游玩方式。"
+
+#: ./heart.lua
+msgid "Hard"
+msgstr "困难"
+
+#: ./heart.lua
+msgid ""
+"Warp pulses every 10 minutes.\n"
+"Warp sickness after 1 hour 20 minutes, disintegration after 2 hours.\n"
+"Strict time limits, must prioritize the exit."
+msgstr ""
+"每 10 分钟触发一次跃迁脉冲。\n"
+"1 小时 20 分钟后出现跃迁病，2 小时后开始瓦解。\n"
+"时间限制严格，必须优先前往撤离点。"
+
+#: ./heart.lua
+msgid "Impossible"
+msgstr "不可能"
+
+#: ./heart.lua
+msgid ""
+"Warp pulses every 5 minutes.\n"
+"Warp sickness after 40 minutes, disintegration after 1 hour.\n"
+"Extremely tight time limits, no mercy."
+msgstr ""
+"每 5 分钟触发一次跃迁脉冲。\n"
+"40 分钟后出现跃迁病，1 小时后开始瓦解。\n"
+"时间限制极其苛刻，毫不留情。"
+
+#: ./heart.lua
+msgid "Whole Room"
+msgstr "整间房间"
+
+#: ./heart.lua
+msgid ""
+"Everything in the extraction room returns with you.\n"
+"Resources are generally not a problem if you reach extraction."
+msgstr ""
+"撤离房间内的一切物品都会随你一同带回。\n"
+"只要能抵达撤离点，资源通常不成问题。"
+
+#: ./heart.lua
+msgid "Whole Room for a Cost"
+msgstr "付费携带整间房间"
+
+#: ./heart.lua
+msgid ""
+"Returns the whole room IF you have a Vortex Token.\n"
+"Otherwise only personal items return.\n"
+"Forces difficult choices about what to bring back."
+msgstr ""
+"若你持有漩涡代币，则可带回整间房间的物品。\n"
+"否则仅能带回随身物品。\n"
+"迫使你在带回什么物资上做出艰难抉择。"
+
+#: ./heart.lua
+msgid "Self Only"
+msgstr "仅限随身"
+
+#: ./heart.lua
+msgid ""
+"Only what you're carrying returns with you.\n"
+"You must always make difficult choices about items."
+msgstr ""
+"只有你随身携带的物品才会随你返回。\n"
+"你必须时刻在物品取舍上做出艰难抉择。"
+
+#: ./heart.lua
+msgid "Free Warp Focus"
+msgstr "免费跃迁聚焦器"
+
+#: ./heart.lua
+msgid ""
+"Warp Home Focus works for FREE (reusable, no cost).\n"
+"Easiest mode - recommended for casual play.\n"
+"Skyward Beacon also works as normal."
+msgstr ""
+"归岛跃迁聚焦器可免费使用（可重复使用，无消耗）。\n"
+"最简单的模式——推荐休闲玩家选择。\n"
+"升空信标也可正常使用。"
+
+#: ./heart.lua
+msgid "Warp Focus Costs 1 Shard"
+msgstr "跃迁聚焦器消耗 1 碎片"
+
+#: ./heart.lua
+msgid ""
+"Warp Home Focus costs 1 warp shard each use.\n"
+"Cannot use if enemies are within 10 tiles.\n"
+"Skyward Beacon also works as normal."
+msgstr ""
+"归岛跃迁聚焦器每次使用消耗 1 枚跃迁碎片。\n"
+"若 10 格内有敌人则无法使用。\n"
+"升空信标也可正常使用。"
+
+#: ./heart.lua
+msgid "Skyward Beacon Only"
+msgstr "仅限升空信标"
+
+#: ./heart.lua
+msgid ""
+"Only crafted Skyward Beacons work (5 shards each).\n"
+"Warp Home Focus does not function.\n"
+"The default balanced option."
+msgstr ""
+"只有制作出的升空信标可用（每个消耗 5 枚碎片）。\n"
+"归岛跃迁聚焦器无法生效。\n"
+"默认的平衡选项。"
+
+#: ./heart.lua
+msgid "Extraction Only"
+msgstr "仅限撤离点"
+
+#: ./heart.lua
+msgid ""
+"NO emergency returns work at all.\n"
+"Only return obelisks can bring you home.\n"
+"Maximum challenge mode."
+msgstr ""
+"所有紧急返程手段均无效。\n"
+"只能通过返程方尖碑回家。\n"
+"最高难度挑战模式。"
+
+#: ./heart.lua
+msgid "Stability I"
+msgstr "稳定性 I"
+
+#: ./heart.lua
+msgid "+2 bonus grace pulses"
+msgstr "额外 +2 次宽限脉冲"
+
+#: ./heart.lua ./items.json
+msgid "Warped Tincture"
+msgid_plural "Warped Tinctures"
+msgstr[0] "跃迁酊剂"
+
+#: ./heart.lua
+msgid "Stability II"
+msgstr "稳定性 II"
+
+#: ./heart.lua
+msgid "+4 total bonus grace pulses"
+msgstr "累计额外 +4 次宽限脉冲"
+
+#: ./heart.lua
+msgid "Warped Elixir"
+msgstr "跃迁灵药"
+
+#: ./heart.lua
+msgid "Stability III"
+msgstr "稳定性 III"
+
+#: ./heart.lua
+msgid "+6 total bonus grace pulses (MAX)"
+msgstr "累计额外 +6 次宽限脉冲（满级）"
+
+#: ./heart.lua
+msgid "Warped Panacea"
+msgstr "跃迁万灵药"
+
+#: ./heart.lua
+msgid "Scouting I"
+msgstr "侦察 I"
+
+#: ./heart.lua
+msgid "Reveal 3x3 area on landing"
+msgstr "着陆时揭露 3x3 区域"
+
+#: ./heart.lua ./items.json
+msgid "Scouting Lens"
+msgid_plural "Scouting Lenses"
+msgstr[0] "侦察透镜"
+
+#: ./heart.lua
+msgid "Scouting II"
+msgstr "侦察 II"
+
+#: ./heart.lua
+msgid "Reveal 5x5 area on landing (MAX)"
+msgstr "着陆时揭露 5x5 区域（满级）"
+
+#: ./heart.lua ./items.json
+msgid "Scouting Scope"
+msgid_plural "Scouting Scopes"
+msgstr[0] "侦察望远镜"
+
+#: ./heart.lua
+msgid "Multiple Exits"
+msgstr "多重撤离点"
+
+#: ./heart.lua
+msgid "2 return obelisks per expedition"
+msgstr "每次远征生成 2 座返程方尖碑"
+
+#: ./heart.lua ./items.json
+msgid "Escape Charm"
+msgid_plural "Escape Charms"
+msgstr[0] "逃生护符"
+
+#: ./heart.lua
+msgid "Large Expeditions"
+msgstr "大型远征"
+
+#: ./heart.lua
+msgid "2x grace period, 125 token reward"
+msgstr "2 倍宽限期，125 代币奖励"
+
+#: ./heart.lua ./items.json
+msgid "Warped Hourglass"
+msgid_plural "Warped Hourglasses"
+msgstr[0] "跃迁沙漏"
+
+#: ./heart.lua
+msgid "Extended Expeditions"
+msgstr "超长远征"
+
+#: ./heart.lua
+msgid "3x grace period, 200 token reward (MAX)"
+msgstr "3 倍宽限期，200 代币奖励（满级）"
+
+#: ./heart.lua
+msgid "Warped Sundial"
+msgstr "跃迁日晷"
+
+#: ./heart.lua
+msgid "Expedition Missions"
+msgstr "远征任务"
+
+#: ./heart.lua
+msgid "1 bonus mission per expedition"
+msgstr "每次远征 1 个额外任务"
+
+#: ./heart.lua
+msgid "Warped Contract"
+msgstr "跃迁契约"
+
+#: ./heart.lua
+msgid "Two Missions"
+msgstr "双重任务"
+
+#: ./heart.lua
+msgid "2 bonus missions per expedition"
+msgstr "每次远征 2 个额外任务"
+
+#: ./heart.lua
+msgid "Reinforced Contract"
+msgstr "强化契约"
+
+#: ./heart.lua
+msgid "Three Missions"
+msgstr "三重任务"
+
+#: ./heart.lua
+msgid "3 bonus missions per expedition"
+msgstr "每次远征 3 个额外任务"
+
+#: ./heart.lua
+msgid "Sealed Contract"
+msgstr "封印契约"
+
+#: ./heart.lua
+msgid "Four Missions"
+msgstr "四重任务"
+
+#: ./heart.lua
+msgid "4 bonus missions per expedition"
+msgstr "每次远征 4 个额外任务"
+
+#: ./heart.lua
+msgid "Binding Contract"
+msgstr "约束契约"
+
+#: ./heart.lua
+msgid "Five Missions"
+msgstr "五重任务"
+
+#: ./heart.lua
+msgid "5 bonus missions per expedition (MAX)"
+msgstr "每次远征 5 个额外任务（满级）"
+
+#: ./heart.lua
+msgid "Eternal Contract"
+msgstr "永恒契约"
+
+#: ./heart.lua
+msgid "You need 4 warp shards to heal yourself."
+msgstr "你需要 4 枚跃迁碎片才能治疗自己。"
+
+#: ./heart.lua
+msgid "You feel refreshed and restored!"
+msgstr "你感觉神清气爽，元气满满！"
+
+#: ./heart.lua
+msgid "Construction"
+msgstr "建造"
+
+#: ./heart.lua
+msgid "Upgrades"
+msgstr "升级"
+
+#: ./heart.lua
+msgid "Services"
+msgstr "服务"
+
+#: ./heart.lua
+msgid "Difficulty Settings"
+msgstr "难度设置"
+
+#: ./heart.lua
+msgid "Information"
+msgstr "信息"
+
+#: ./heart.lua
+msgid "Rank-Up Challenges"
+msgstr "晋升挑战"
+
+#: ./heart.lua ./main.lua
+msgid "Close"
+msgstr "关闭"
+
+#: ./heart.lua
+msgid "Heal me (4 Warp Shards)"
+msgstr "治疗我（4 枚跃迁碎片）"
+
+#: ./heart.lua
+msgid "Heal me (Free)"
+msgstr "治疗我（免费）"
+
+#: ./heart.lua
+msgid "View expedition statistics"
+msgstr "查看远征统计"
+
+#: ./heart.lua
+msgid "Back"
+msgstr "返回"
+
+#: ./heart.lua
+#, c-format
+msgid "Success Rate: %d%%"
+msgstr "成功率：%d%%"
+
+#: ./heart.lua
+#, c-format
+msgid ""
+"Failed Expeditions: %d\n"
+msgstr ""
+"失败远征：%d\n"
+
+#: ./heart.lua
+#, c-format
+msgid ""
+"Successful Returns: %d\n"
+msgstr ""
+"成功撤离：%d\n"
+
+#: ./heart.lua
+#, c-format
+msgid ""
+"Total Expeditions: %d\n"
+msgstr ""
+"总远征次数：%d\n"
+
+#: ./heart.lua
+#, c-format
+msgid ""
+"Current Rank: %s (%d)\n"
+msgstr ""
+"当前位阶：%s（%d）\n"
+
+#: ./heart.lua
+msgid ""
+"=== Expedition Statistics ===\n"
+msgstr ""
+"=== 远征统计 ===\n"
+
+#: ./heart.lua
+msgid "Upgrades (Craft items near Heart to unlock)"
+msgstr "升级（在浮空岛之心附近制作物品以解锁）"
+
+#: ./heart.lua
+#, c-format
+msgid "Stability: MAX (+%d pulses)"
+msgstr "稳定性：已满级（+%d 次脉冲）"
+
+#: ./heart.lua
+#, c-format
+msgid "Stability: Level %d - Next: %s (craft %s)"
+msgstr "稳定性：等级 %d - 下一级：%s（制作 %s）"
+
+#: ./heart.lua
+msgid "Scouting: MAX (5x5 reveal)"
+msgstr "侦察：已满级（显示 5x5 区域）"
+
+#: ./heart.lua
+#, c-format
+msgid "Scouting: Level %d - Next: %s (craft %s)"
+msgstr "侦察：等级 %d - 下一级：%s（制作 %s）"
+
+#: ./heart.lua
+msgid "Exits: Unlocked (2 per expedition)"
+msgstr "撤离点：已解锁（每次远征 2 个）"
+
+#: ./heart.lua
+#, c-format
+msgid "Exits: Not unlocked - craft %s"
+msgstr "撤离点：未解锁 - 制作 %s"
+
+#: ./heart.lua
+msgid "Expedition Length: MAX (Extended available)"
+msgstr "远征时长：已满级（可进行延长远征）"
+
+#: ./heart.lua
+#, c-format
+msgid "Expedition Length: Level %d - Next: %s (craft %s)"
+msgstr "远征时长：等级 %d - 下一级：%s（制作 %s）"
+
+#: ./heart.lua
+#, c-format
+msgid "Bonus Missions: MAX (%d per expedition)"
+msgstr "额外任务：已满级（每次远征 %d 个）"
+
+#: ./heart.lua
+#, c-format
+msgid "Bonus Missions: %d per expedition - Next: %s (craft %s)"
+msgstr "额外任务：每次远征 %d 个 - 下一级：%s（制作 %s）"
+
+#: ./heart.lua
+#, c-format
+msgid "Bonus Missions: Not unlocked - craft %s"
+msgstr "额外任务：未解锁 - 制作 %s"
+
+#: ./heart.lua
+msgid "How do upgrades work?"
+msgstr "升级如何运作？"
+
+#: ./heart.lua
+msgid "Bonus Missions is at maximum level (5 missions per expedition)."
+msgstr "额外任务已达到最高等级（每次远征 5 个任务）。"
+
+#: ./heart.lua
+#, c-format
+msgid ""
+"%s: %s\n"
+"Craft: %s"
+msgstr ""
+"%s：%s\n"
+"制作：%s"
+
+#: ./heart.lua
+msgid "Expedition Length is at maximum (Extended Expeditions available)."
+msgstr "远征时长已达到最高等级（可进行延长远征）。"
+
+#: ./heart.lua
+msgid "Multiple Exits is unlocked (2 return obelisks per expedition)."
+msgstr "多重撤离点已解锁（每次远征 2 座返回方尖碑）。"
+
+#: ./heart.lua
+msgid "Scouting is at maximum level (5x5 area revealed on landing)."
+msgstr "侦察已达到最高等级（降落时显示 5x5 区域）。"
+
+#: ./heart.lua
+msgid "Stability is at maximum level (+6 bonus grace pulses)."
+msgstr "稳定性已达到最高等级（+6 次额外宽限脉冲）。"
+
+#: ./heart.lua
+msgid "Each upgrade requires different scavenged items. Check the crafting menu for requirements."
+msgstr "每项升级都需要不同的搜刮物品。请在制作菜单中查看所需材料。"
+
+#: ./heart.lua
+msgid ""
+"5. Activate the crafted item to unlock the upgrade\n"
+"\n"
+msgstr ""
+"5. 激活制作好的物品以解锁该升级\n"
+"\n"
+
+#: ./heart.lua
+msgid ""
+"4. Craft the upgrade artifact (e.g., 'Warped Tincture')\n"
+msgstr ""
+"4. 制作升级造物（例如“扭曲酊剂”）\n"
+
+#: ./heart.lua
+msgid ""
+"3. Open the crafting menu (& key) near the Heart\n"
+msgstr ""
+"3. 在浮空岛之心附近打开制作菜单（& 键）\n"
+
+#: ./heart.lua
+msgid ""
+"2. Return home safely with your loot\n"
+msgstr ""
+"2. 带着战利品安全返回浮空岛\n"
+
+#: ./heart.lua
+msgid ""
+"1. Gather the required items during expeditions\n"
+msgstr ""
+"1. 在远征期间收集所需物品\n"
+
+#: ./heart.lua
+msgid ""
+"To unlock upgrades, you must CRAFT special artifacts near the Heart of the Island.\n"
+"\n"
+msgstr ""
+"要解锁升级，你必须在浮空岛之心附近制作特殊造物。\n"
+"\n"
+
+#: ./heart.lua
+msgid ""
+"=== How Upgrades Work ===\n"
+msgstr ""
+"=== 升级说明 ===\n"
+
+#: ./heart.lua
+msgid "Explain rank-up system"
+msgstr "解释位阶晋升系统"
+
+#: ./heart.lua
+msgid "View my current rank"
+msgstr "查看我当前的位阶"
+
+#: ./heart.lua
+msgid "Rank 1 Challenge: Proof of Determination"
+msgstr "位阶 1 挑战：决心证明"
+
+#: ./heart.lua
+msgid "Rank 2 Challenge: Proof of Mastery"
+msgstr "位阶 2 挑战：精通证明"
+
+#: ./heart.lua
+msgid "Completing this proves you have achieved ultimate mastery of survival."
+msgstr "完成此挑战证明你已达到生存的至高境界。"
+
+#: ./heart.lua
+msgid ""
+"- Must be crafted near the Heart\n"
+"\n"
+msgstr ""
+"- 必须在浮空岛之心附近制作\n"
+"\n"
+
+#: ./heart.lua
+msgid ""
+"- PRY quality 2\n"
+msgstr ""
+"- 撬动（PRY）品质 2\n"
+
+#: ./heart.lua
+msgid ""
+"- CUT_FINE quality 2\n"
+msgstr ""
+"- 精细切割（CUT_FINE）品质 2\n"
+
+#: ./heart.lua
+msgid ""
+"- BUTCHER quality 16\n"
+msgstr ""
+"- 解剖（BUTCHER）品质 16\n"
+
+#: ./heart.lua
+msgid ""
+"- 4 warp shards\n"
+msgstr ""
+"- 4 个跃迁碎片\n"
+
+#: ./heart.lua
+msgid ""
+"Requirements:\n"
+msgstr ""
+"要求：\n"
+
+#: ./heart.lua
+msgid ""
+"=== Proof of Mastery ===\n"
+msgstr ""
+"=== 精通证明 ===\n"
+
+#: ./heart.lua
+msgid "Completing this proves you have mastered basic survival and tool-making."
+msgstr "完成此挑战证明你已掌握基础生存与工具制作。"
+
+#: ./heart.lua
+msgid ""
+"- WRENCH quality 2\n"
+msgstr ""
+"- 扳手（WRENCH）品质 2\n"
+
+#: ./heart.lua
+msgid ""
+"- SAW_W quality 2\n"
+msgstr ""
+"- 木锯（SAW_W）品质 2\n"
+
+#: ./heart.lua
+msgid ""
+"- HAMMER quality 2\n"
+msgstr ""
+"- 锤子（HAMMER）品质 2\n"
+
+#: ./heart.lua
+msgid ""
+"- 2 warp shards\n"
+msgstr ""
+"- 2 个跃迁碎片\n"
+
+#: ./heart.lua
+msgid ""
+"=== Proof of Determination ===\n"
+msgstr ""
+"=== 决心证明 ===\n"
+
+#: ./heart.lua
+msgid ""
+"Rank 1 unlocks at 10 successful raids\n"
+"Rank 2 unlocks at 20 successful raids"
+msgstr ""
+"位阶 1 在成功突袭 10 次后解锁\n"
+"位阶 2 在成功突袭 20 次后解锁"
+
+#: ./heart.lua
+#, c-format
+msgid ""
+"Current Rank: %s (%d)\n"
+"Successful Expeditions: %d\n"
+"\n"
+msgstr ""
+"当前位阶：%s（%d）\n"
+"成功远征：%d\n"
+"\n"
+
+#: ./heart.lua
+msgid "Completing these challenges unlocks new recipes and capabilities. "
+msgstr "完成这些挑战可解锁新的配方与能力。"
+
+#: ./heart.lua
+msgid "These require crafting special items near the Heart that demonstrate you have gathered the tools and skills needed to survive. "
+msgstr "这些挑战要求你在浮空岛之心附近制作特殊物品，以证明你已备齐生存所需的工具与技能。"
+
+#: ./heart.lua
+msgid "Beyond automatic rank progression, you can prove your mastery by completing rank-up challenges. "
+msgstr "除了自动位阶晋升外，你还可以通过完成晋升挑战来证明自己的实力。"
+
+#: ./heart.lua
+msgid "What is this place?"
+msgstr "这是什么地方？"
+
+#: ./heart.lua
+msgid "Explain expeditions"
+msgstr "解释远征机制"
+
+#: ./heart.lua
+msgid "Explain warp shards and tokens"
+msgstr "解释跃迁碎片与代币"
+
+#: ./heart.lua
+msgid "Craft the infinity nodes first, deploy them on your island, then use them to craft resources from tokens."
+msgstr "先制作无限节点并部署在你的浮空岛上，然后用它们将代币转化为资源。"
+
+#: ./heart.lua
+msgid "Material tokens (50 per successful expedition) can be converted into raw resources at infinity nodes. "
+msgstr "材料代币（每次成功远征可获得 50 个）可在无限节点处转化为基础资源。"
+
+#: ./heart.lua
+msgid "They're used for healing and upgrades. "
+msgstr "它们可用于治疗与升级。"
+
+#: ./heart.lua
+msgid "Warp shards are earned by completing missions and searching for treasure. "
+msgstr "跃迁碎片可通过完成任务和搜寻宝藏获得。"
+
+#: ./heart.lua
+msgid "Find the exit (marked with a return obelisk) and return home before it's too late!"
+msgstr "找到撤离点（由返回方尖碑标记），在为时已晚之前返回浮空岛！"
+
+#: ./heart.lua
+msgid "After 12 stages, you'll start taking damage. "
+msgstr "12 个阶段后，你将开始受到伤害。"
+
+#: ./heart.lua
+msgid "Every 5 minutes, warp sickness advances. "
+msgstr "每 5 分钟，跃迁病会恶化一阶。"
+
+#: ./heart.lua
+msgid "You'll teleport to a random location with three missions: find the exit, kill enemies, and find warp shards. "
+msgstr "你将被传送至随机地点并领到三项任务：找到撤离点、击杀敌人，以及寻找跃迁碎片。"
+
+#: ./heart.lua
+msgid "Use the Warp Obelisk to begin an expedition. "
+msgstr "使用跃迁方尖碑开始远征。"
+
+#: ./heart.lua
+msgid "If you die, you'll respawn here but lose everything you were carrying."
+msgstr "如果你死亡，会在这里重生，但会丢失身上携带的所有物品。"
+
+#: ./heart.lua
+msgid "Gather resources, complete missions, and return before warp sickness kills you. "
+msgstr "收集资源、完成任务，并在跃迁病要了你的命之前撤离。"
+
+#: ./heart.lua
+msgid "Use the Warp Obelisk to teleport to the surface and begin expeditions. "
+msgstr "使用跃迁方尖碑传送至地表并开始远征。"
+
+#: ./heart.lua
+msgid "This floating island is your sanctuary. "
+msgstr "这座浮空岛是你的避难所。"
+
+#: ./heart.lua
+msgid "ERROR: Failed to create construction mission"
+msgstr "错误：创建建造任务失败"
+
+#: ./heart.lua
+msgid "ERROR: Could not get map"
+msgstr "错误：无法获取地图"
+
+#: ./heart.lua
+msgid "ERROR: Invalid terrain ID: "
+msgstr "错误：无效的地形 ID："
+
+#: ./heart.lua
+#, c-format
+msgid "current ter at %s is %s"
+msgstr "%s 处当前地形为 %s"
+
+#: ./heart.lua
+msgid "WARNING: Failed to set terrain at position"
+msgstr "警告：在该位置设置地形失败"
+
+#: ./heart.lua
+msgid "Island Construction"
+msgstr "浮空岛建造"
+
+#: ./heart.lua
+msgid "Basement - Already Built"
+msgstr "地下室 - 已建造"
+
+#: ./heart.lua
+#, c-format
+msgid "Build Basement (%d Material Tokens)"
+msgstr "建造地下室（%d 个材料代币）"
+
+#: ./heart.lua
+msgid "Expansion 1 - Already Built"
+msgstr "扩建 1 - 已建造"
+
+#: ./heart.lua
+#, c-format
+msgid "Build Expansion 1 - Corridors (%d Material Tokens)"
+msgstr "建造扩建 1 - 走廊（%d 个材料代币）"
+
+#: ./heart.lua
+msgid "Expansion 2 - Already Built"
+msgstr "扩建 2 - 已建造"
+
+#: ./heart.lua
+#, c-format
+msgid "Build Expansion 2 - Central Room (%d Material Tokens)"
+msgstr "建造扩建 2 - 中央室（%d 个材料代币）"
+
+#: ./heart.lua
+msgid "Expansion 3 - Already Built"
+msgstr "扩建 3 - 已建造"
+
+#: ./heart.lua
+#, c-format
+msgid "Build Expansion 3 - Large Room (%d Material Tokens)"
+msgstr "建造扩建 3 - 大厅（%d 个材料代币）"
+
+#: ./heart.lua
+msgid "Expansion 4 - Already Built"
+msgstr "扩建 4 - 已建造"
+
+#: ./heart.lua
+#, c-format
+msgid "Build Expansion 4 - Maximum Size (%d Material Tokens)"
+msgstr "建造扩建 4 - 最大规模（%d 个材料代币）"
+
+#: ./heart.lua
+#, c-format
+msgid "You need %d material tokens to build the basement."
+msgstr "你需要 %d 个材料代币才能建造地下室。"
+
+#: ./heart.lua
+msgid "Construction beginning... The island trembles as new spaces form."
+msgstr "施工开始……随着新空间成形，浮空岛微微颤抖。"
+
+#: ./heart.lua
+msgid "A basement has been carved into the island's depths!"
+msgstr "一座地下室已在浮空岛深处开辟出来！"
+
+#: ./heart.lua
+#, c-format
+msgid "You need %d material tokens for this expansion."
+msgstr "你需要 %d 个材料代币才能进行此次扩建。"
+
+#: ./heart.lua
+msgid "Expanding the basement..."
+msgstr "正在扩建地下室……"
+
+#: ./heart.lua
+msgid "Cross-shaped corridors now extend from the central room! A skylight illuminates from above."
+msgstr "十字形走廊如今从中央室向外延伸！一扇天窗从上方洒下光亮。"
+
+#: ./heart.lua
+msgid "Widening the corridors..."
+msgstr "正在加宽走廊……"
+
+#: ./heart.lua
+msgid "The corridors have been widened with additional rooms!"
+msgstr "走廊已经加宽，并增添了额外的房间！"
+
+#: ./heart.lua
+msgid "Expanding the central room..."
+msgstr "正在扩建中央室……"
+
+#: ./heart.lua
+msgid "The central room has been greatly enlarged!"
+msgstr "中央室已大幅扩大！"
+
+#: ./heart.lua
+msgid "Final expansion underway..."
+msgstr "正在进行最终扩建……"
+
+#: ./heart.lua
+msgid "The basement has reached its maximum size! Your sanctuary is complete."
+msgstr "地下室已达到最大规模！你的避难所完工了。"
+
+#: ./heart.lua
+msgid "Unknown"
+msgstr "未知"
+
+#: ./heart.lua
+#, c-format
+msgid "Warp Pulse Timing: %s"
+msgstr "跃迁脉冲间隔：%s"
+
+#: ./heart.lua
+#, c-format
+msgid "Return Obelisk Behavior: %s"
+msgstr "返回方尖碑行为：%s"
+
+#: ./heart.lua
+#, c-format
+msgid "Emergency Return Options: %s"
+msgstr "紧急撤离选项：%s"
+
+#: ./heart.lua
+msgid "Select Warp Pulse Timing"
+msgstr "选择跃迁脉冲间隔"
+
+#: ./heart.lua
+#, c-format
+msgid "Pulse timing set to %s (%d minute intervals)."
+msgstr "脉冲间隔已设为 %s（每 %d 分钟一次）。"
+
+#: ./heart.lua
+msgid "Select Return Obelisk Behavior"
+msgstr "选择返回方尖碑行为"
+
+#: ./heart.lua
+#, c-format
+msgid "Return obelisk behavior set to: %s"
+msgstr "返回方尖碑行为已设为：%s"
+
+#: ./heart.lua
+msgid "Select Emergency Return Options"
+msgstr "选择紧急撤离选项"
+
+#: ./heart.lua
+#, c-format
+msgid "Emergency return options set to: %s"
+msgstr "紧急撤离选项已设为：%s"
+
+#: ./items.json
+msgid "sky island warp remote"
+msgid_plural "sky island warp remotes"
+msgstr[0] "浮空岛跃迁遥控器"
+
+#. ~ Description for {'str': 'sky island warp remote'}
+#: ./items.json
+msgid "A handheld device that can initiate warp expeditions. Debug/testing item only - spawn via debug menu if needed."
+msgstr "一种可以发起跃迁远征的手持设备。仅限调试/测试使用——如有需要请通过调试菜单生成。"
+
+#: ./items.json
+msgid "sky island return remote"
+msgid_plural "sky island return remotes"
+msgstr[0] "浮空岛返回遥控器"
+
+#. ~ Description for {'str': 'sky island return remote'}
+#: ./items.json
+msgid "A handheld device that can teleport you back to your home location. Debug/testing item only - spawn via debug menu if needed."
+msgstr "一种可以将你传送回出发位置的手持设备。仅限调试/测试使用——如有需要请通过调试菜单生成。"
+
+#: ./items.json
+msgid "warp shard"
+msgid_plural "warp shards"
+msgstr[0] "跃迁碎片"
+
+#. ~ Description for {'str': 'warp shard'}
+#: ./items.json
+msgid "A small quantity of airy-thin material that resembles flaked obsidian. It glints with a purplish shimmer that seems to stretch beyond itself and into the air. These shards are the currency of your sanctuary island and can be exchanged for valuable upgrades."
+msgstr "一小片轻薄如空气、形似黑曜石碎片的物质。它闪烁着紫色的微光，仿佛能延伸到自身之外、融入空气之中。这些碎片是浮空岛避难所的货币，可用于兑换珍贵的升级。"
+
+#: ./items.json
+msgid "Dummy item for Sky Island furniture. If you see this, then something went wrong."
+msgstr "浮空岛家具占位物品。如果你看到这个，说明哪里出错了。"
+
+#: ./items.json
+msgid "material token"
+msgid_plural "material tokens"
+msgstr[0] "材料代币"
+
+#. ~ Description for {'str': 'material token'}
+#: ./items.json
+msgid "A very tiny disc-shaped blue wafer. It seems to shift in your grasp, feeling one moment like a grain of sand, then a sharp metal fragment, then a wooden splinter. These miniature tokens are rewarded for surviving a raid, and can be crafted on your island for a large supply of common resources by using infinity nodes as a catalyst."
+msgstr "一枚极小的蓝色圆盘状薄片。它在你手中仿佛不断变幻，一会儿像一粒沙子，一会儿像锋利的金属碎片，一会儿又像木屑。这种微型代币是成功突袭后的奖励，可在浮空岛上以无限节点为催化剂制作成大量常见资源。"
+
+#: ./items.json
+msgid "warped bag"
+msgid_plural "warped bags"
+msgstr[0] "跃迁袋"
+
+#. ~ Description for {'str': 'warped bag'}
+#: ./items.json
+msgid "This is a template you shouldn't actually see."
+msgstr "这是一个你本不应看到的模板。"
+
+#: ./items.json
+msgid "warped hauler's harness"
+msgid_plural "warped hauler's harnesses"
+msgstr[0] "跃迁搬运背带"
+
+#. ~ Description for {'str': "warped hauler's harness"}
+#: ./items.json
+msgid "A looped pair of shimmering blue-black straps that can be worn over the shoulders like a harness. They can snugly fit a single item of nearly any size in comfort, and any burdens carried here feel twice as light. Ideal for squeezing one more bulky item home through the exit when your hands are already full, or even some container packed full of other items! Just beware you don't break your back doing it."
+msgstr "一对环状、泛着蓝黑色微光的背带，可像背具一样套在肩上。它能舒适地固定住几乎任何尺寸的单件物品，并且在这里携带的任何重物感觉都轻了一倍。非常适合在双手已经拿满时，经由撤离点再塞一件大件物品带回家，甚至可以塞进装满其他物品的容器！只是小心别把背压断了。"
+
+#: ./items.json
+msgid "warped grass seeds"
+msgid_plural "warped grass seeds"
+msgstr[0] "跃迁草籽"
+
+#. ~ Description for {'str_sp': 'warped grass seeds'}
+#: ./items.json
+msgid "While these are certainly imbued with warp, they don't seem to have any supernatural powers beyond just growing quickly. A nice option if you want to re-plant grass on your island, for decoration's sake."
+msgstr "虽然这些种子确实蕴含着跃迁之力，但除了生长得特别快之外，似乎没有什么超自然力量。如果你想为了装饰在浮空岛上重新种草，这是个不错的选择。"
+
+#: ./items.json
+msgid "vortex token"
+msgid_plural "vortex tokens"
+msgstr[0] "漩涡代币"
+
+#. ~ Description for {'str': 'vortex token'}
+#: ./items.json
+msgid "This irregular purplish lump seems to slowly pull in air even while you hold it in your hand. If you have one with you when you activate the return obelisk and the obelisk is correctly configured, it will drag the entire contents of the room with you back up to your island."
+msgstr "这个不规则的紫色团块即使握在手中，似乎也在缓缓吸入空气。如果你在激活返回方尖碑时随身携带一枚，且方尖碑配置正确，它会将整个房间里的所有东西连同你一起拽回浮空岛。"
+
+#: ./items.json
+msgid "warped animal carrier"
+msgid_plural "warped animal carriers"
+msgstr[0] "跃迁动物提笼"
+
+#. ~ Description for {'str': 'warped animal carrier'}
+#: ./items.json
+msgid "A hand-sized cage with a shimmering portal at its aperture. Despite being shaped more like a cat carrier, the power of warp enables it to capture creatures far bigger than you. This may be your best bet for bringing animals home to your island sanctuary. Activate to capture an adjacent animal, or to release a carried animal."
+msgstr "一只手掌大小的笼子，开口处闪烁着传送门。尽管外形更像猫笼，但跃迁之力让它能捕获比你大得多的生物。这或许是你把动物带回浮空岛避难所的最佳选择。激活可捕获相邻的动物，或放出笼中携带的动物。"
+
+#: ./items.json
+msgid "Autodoc copyplate (inert)"
+msgid_plural "Autodoc copyplates (inert)"
+msgstr[0] "自动手术机复制板（惰性）"
+
+#. ~ Description for {'str': 'Autodoc copyplate (inert)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the advanced tech found within a modern Autodoc, and can be used to create a working copy at your sanctuary. However, it is inert in its current state and must first be imprinted on a working Autodoc. To do so, find an Autodoc during an expedition and activate this item while standing next to it."
+msgstr "这块奇异的黑曜石色平板能够模仿现代自动手术机中的先进科技，并可用于在你的避难所中制造一台可用的复制品。不过，它目前处于惰性状态，必须先在可用的自动手术机上印刻。为此，请在远征期间找到一台自动手术机，站在它旁边激活此物品。"
+
+#: ./items.json
+msgid "Autodoc copyplate (activated)"
+msgid_plural "Autodoc copyplates (activated)"
+msgstr[0] "自动手术机复制板（已激活）"
+
+#. ~ Description for {'str': 'Autodoc copyplate (activated)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the advanced tech found within a modern Autodoc, and can be used to create a working copy at your sanctuary. It has been successfully activated and can be used as the catalyst to create a new Autodoc at a location of your choosing using the construction menu. Requires an adjacent Autodoc Couch to function."
+msgstr "这块奇异的黑曜石色平板能够模仿现代自动手术机中的先进科技，并可用于在你的避难所中制造一台可用的复制品。它已成功激活，可作为催化剂，通过建造菜单在你选定的位置建造一台新的自动手术机。需要相邻放置一张自动手术床才能运行。"
+
+#: ./items.json
+msgid "Autodoc Couch copyplate (inert)"
+msgid_plural "Autodoc Couch copyplates (inert)"
+msgstr[0] "自动手术床复制板（惰性）"
+
+#. ~ Description for {'str': 'Autodoc Couch copyplate (inert)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the patient interface couch used with an Autodoc. It is inert and must first be imprinted on a working Autodoc Couch. Find one during an expedition and activate this item while standing next to it."
+msgstr "这块奇异的黑曜石色平板能够模仿与自动手术机配套使用的病患交互床。它处于惰性状态，必须先在可用的自动手术床上印刻。请在远征期间找到一张自动手术床，站在它旁边激活此物品。"
+
+#: ./items.json
+msgid "Autodoc Couch copyplate (activated)"
+msgid_plural "Autodoc Couch copyplates (activated)"
+msgstr[0] "自动医疗机诊疗床复制板（已激活）"
+
+#. ~ Description for {'str': 'Autodoc Couch copyplate (activated)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the patient interface couch used with an Autodoc. It has been activated and can be used to create a new Autodoc Couch via the construction menu. Must be placed adjacent to an Autodoc to function."
+msgstr "这块奇异的黑曜石色板材能够模仿配合自动医疗机使用的患者交互诊疗床。它已被激活，可以通过建造菜单用来建造一座新的自动医疗机诊疗床。必须放置在自动医疗机旁边才能正常工作。"
+
+#: ./items.json
+msgid "Nanofabricator copyplate (inert)"
+msgid_plural "Nanofabricator copyplates (inert)"
+msgstr[0] "纳米制造机复制板（惰性）"
+
+#. ~ Description for {'str': 'Nanofabricator copyplate (inert)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the main unit of a Nanofabricator. It is inert and must first be imprinted on a working Nanofabricator body. Find one during an expedition and activate this item while standing next to it."
+msgstr "这块奇异的黑曜石色板材能够模仿纳米制造机的主机。它目前处于惰性状态，必须先在运行中的纳米制造机机身上进行拓印。在远征中找到一台，然后站在它旁边激活此物品。"
+
+#: ./items.json
+msgid "Nanofabricator copyplate (activated)"
+msgid_plural "Nanofabricator copyplates (activated)"
+msgstr[0] "纳米制造机复制板（已激活）"
+
+#. ~ Description for {'str': 'Nanofabricator copyplate (activated)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the main unit of a Nanofabricator. It has been activated and can be used to create a new Nanofabricator body via the construction menu. Must be placed adjacent to a Nanofabricator Control Panel to function."
+msgstr "这块奇异的黑曜石色板材能够模仿纳米制造机的主机。它已被激活，可以通过建造菜单用来建造一台新的纳米制造机机身。必须放置在纳米制造机控制面板旁边才能正常工作。"
+
+#: ./items.json
+msgid "Nanofabricator Control Panel copyplate (inert)"
+msgid_plural "Nanofabricator Control Panel copyplates (inert)"
+msgstr[0] "纳米制造机控制面板复制板（惰性）"
+
+#. ~ Description for {'str': 'Nanofabricator Control Panel copyplate (inert)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the control panel of a Nanofabricator. It is inert and must first be imprinted on a working Nanofabricator control panel. Find one during an expedition and activate this item while standing next to it."
+msgstr "这块奇异的黑曜石色板材能够模仿纳米制造机的控制面板。它目前处于惰性状态，必须先在运行中的纳米制造机控制面板上进行拓印。在远征中找到一个，然后站在它旁边激活此物品。"
+
+#: ./items.json
+msgid "Nanofabricator Control Panel copyplate (activated)"
+msgid_plural "Nanofabricator Control Panel copyplates (activated)"
+msgstr[0] "纳米制造机控制面板复制板（已激活）"
+
+#. ~ Description for {'str': 'Nanofabricator Control Panel copyplate
+#. (activated)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the control panel of a Nanofabricator. It has been activated and can be used to create a new Nanofabricator control panel via the construction menu. Must be placed adjacent to a Nanofabricator body to function."
+msgstr "这块奇异的黑曜石色板材能够模仿纳米制造机的控制面板。它已被激活，可以通过建造菜单用来建造一个新的纳米制造机控制面板。必须放置在纳米制造机机身旁边才能正常工作。"
+
+#: ./items.json
+msgid "CVD Machine copyplate (inert)"
+msgid_plural "CVD Machine copyplates (inert)"
+msgstr[0] "CVD机器复制板（惰性）"
+
+#. ~ Description for {'str': 'CVD Machine copyplate (inert)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the main unit of a CVD Machine. It is inert and must first be imprinted on a working CVD Machine body. Find one during an expedition and activate this item while standing next to it."
+msgstr "这块奇异的黑曜石色板材能够模仿CVD机器的主机。它目前处于惰性状态，必须先在运行中的CVD机器机身上进行拓印。在远征中找到一台，然后站在它旁边激活此物品。"
+
+#: ./items.json
+msgid "CVD Machine copyplate (activated)"
+msgid_plural "CVD Machine copyplates (activated)"
+msgstr[0] "CVD机器复制板（已激活）"
+
+#. ~ Description for {'str': 'CVD Machine copyplate (activated)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the main unit of a CVD Machine. It has been activated and can be used to create a new CVD Machine body via the construction menu. Must be placed adjacent to a CVD Control Panel to function."
+msgstr "这块奇异的黑曜石色板材能够模仿CVD机器的主机。它已被激活，可以通过建造菜单用来建造一台新的CVD机器机身。必须放置在CVD控制面板旁边才能正常工作。"
+
+#: ./items.json
+msgid "CVD Control Panel copyplate (inert)"
+msgid_plural "CVD Control Panel copyplates (inert)"
+msgstr[0] "CVD控制面板复制板（惰性）"
+
+#. ~ Description for {'str': 'CVD Control Panel copyplate (inert)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the control panel of a CVD Machine. It is inert and must first be imprinted on a working CVD control panel. Find one during an expedition and activate this item while standing next to it."
+msgstr "这块奇异的黑曜石色板材能够模仿CVD机器的控制面板。它目前处于惰性状态，必须先在运行中的CVD控制面板上进行拓印。在远征中找到一个，然后站在它旁边激活此物品。"
+
+#: ./items.json
+msgid "CVD Control Panel copyplate (activated)"
+msgid_plural "CVD Control Panel copyplates (activated)"
+msgstr[0] "CVD控制面板复制板（已激活）"
+
+#. ~ Description for {'str': 'CVD Control Panel copyplate (activated)'}
+#: ./items.json
+msgid "This strange obsidian-colored plate is capable of mimicking the control panel of a CVD Machine. It has been activated and can be used to create a new CVD control panel via the construction menu. Must be placed adjacent to a CVD Machine body to function."
+msgstr "这块奇异的黑曜石色板材能够模仿CVD机器的控制面板。它已被激活，可以通过建造菜单用来建造一个新的CVD控制面板。必须放置在CVD机器机身旁边才能正常工作。"
+
+#: ./items.json
+msgid "Labs Catalyst"
+msgid_plural "Labs Catalysts"
+msgstr[0] "实验室催化剂"
+
+#. ~ Description for {'str': 'Labs Catalyst'}
+#: ./items.json
+msgid "A bit of warp power, a magnetic stripe keycard from a dangerous place, and a little hope, blended well. This item is required to begin a Labs expedition, and is consumed when leaving."
+msgstr "一点跃迁能量、一张来自危险之地的磁条钥匙卡，再加一点希望，充分混合而成。此物品是开启实验室远征所必需的，会在出发时消耗。"
+
+#: ./items.json
+msgid "Heartseed"
+msgid_plural "Heartseeds"
+msgstr[0] "岛心之种"
+
+#. ~ Description for {'str': 'Heartseed'}
+#: ./items.json
+msgid "A whorl of black stone that feels impossibly heavy for its size. Activate this on your island to place the Heart of the Island, the catalyst of future upgrades."
+msgstr "一团黑色的石头，拿在手里沉重得与它的体积极不相称。在你的浮空岛上激活它即可放置浮空岛之心——它是后续各项升级的催化剂。"
+
+#: ./items.json
+msgid "infinity tree sapling"
+msgid_plural "infinity tree saplings"
+msgstr[0] "无尽之树幼苗"
+
+#. ~ Description for {'str': 'infinity tree sapling'}
+#: ./items.json
+msgid "A fragile little wisp of a sapling. Its leaves shake and quiver, shimmering with strange energies. Activate this on your island to place an infinity tree, which can be used as a catalyst to turn material tokens into wooden resources."
+msgstr "一株纤弱的小树苗，叶片微微颤动，闪烁着奇异的能量光泽。在你的浮空岛上激活它即可放置一棵无尽之树，它可作为催化剂将材料代币转化为木材资源。"
+
+#: ./items.json
+msgid "infinity stone source"
+msgid_plural "infinity stone sources"
+msgstr[0] "无尽石源"
+
+#. ~ Description for {'str': 'infinity stone source'}
+#: ./items.json
+msgid "A crackling little cluster of pebbles that spark as they knock together, tumbling about from forces unseen. Activate this on your island to place an infinity stone, which can be used as a catalyst to turn material tokens into stony and earthen resources."
+msgstr "一小簇噼啪作响的鹅卵石，在无形力量的驱使下彼此碰撞翻滚并迸出火花。在你的浮空岛上激活它即可放置一块无尽之石，它可作为催化剂将材料代币转化为石材和泥土资源。"
+
+#: ./items.json
+msgid "infinity ore crucible"
+msgid_plural "infinity ore crucibles"
+msgstr[0] "无尽矿石坩埚"
+
+#. ~ Description for {'str': 'infinity ore crucible'}
+#: ./items.json
+msgid "A miniature tangle of metal that resembles a dust bunny made of barbed wire. It twists in upon itself endlessly, folding and unfolding in ways that don't seem possible. Activate this on your island to place an infinity ore, which can be used as a catalyst to turn material tokens into metal resources."
+msgstr "一团微型的金属乱丝，看起来像是铁丝网做的灰尘团。它无休止地向内扭曲，以违背常理的方式折叠又展开。在你的浮空岛上激活它即可放置一处无尽矿脉，它可作为催化剂将材料代币转化为金属资源。"
+
+#: ./items.json
+msgid "nearby infinity tree"
+msgid_plural "nearby infinity trees"
+msgstr[0] "附近的无尽之树"
+
+#. ~ Description for {'str': 'nearby infinity tree'}
+#. ~ Description for {'str': 'nearby infinity stone'}
+#. ~ Description for {'str': 'nearby infinity ore'}
+#. ~ Description for {'str': 'Heart of the Island'}
+#: ./items.json
+msgid "This is a crafting_pseudo_item. If you have it, something is wrong."
+msgstr "这是一个 crafting_pseudo_item（合成伪物品）。如果你拥有它，说明哪里出错了。"
+
+#: ./items.json
+msgid "nearby infinity stone"
+msgid_plural "nearby infinity stones"
+msgstr[0] "附近的无尽之石"
+
+#: ./items.json
+msgid "nearby infinity ore"
+msgid_plural "nearby infinity ores"
+msgstr[0] "附近的无尽矿脉"
+
+#: ./items.json
+msgid "Proof of Determination"
+msgid_plural "Proofs of Determination"
+msgstr[0] "决心之证"
+
+#. ~ Description for {'str': 'Proof of Determination', 'str_pl': 'Proofs of
+#. Determination'}
+#: ./items.json
+msgid "A metaphysical artifact proving your determination to survive. Activate near the Heart of the Island to advance your rank."
+msgstr "一件形而上的神器，证明了你求生的决心。在浮空岛之心附近激活即可提升你的等级。"
+
+#: ./items.json
+msgid "Proof of Mastery"
+msgid_plural "Proofs of Mastery"
+msgstr[0] "精通之证"
+
+#. ~ Description for {'str': 'Proof of Mastery', 'str_pl': 'Proofs of
+#. Mastery'}
+#: ./items.json
+msgid "A metaphysical artifact proving your mastery of survival. Activate near the Heart of the Island to advance your rank."
+msgstr "一件形而上的神器，证明了你对生存之道的精通。在浮空岛之心附近激活即可提升你的等级。"
+
+#. ~ Description for {'str': 'Warped Tincture'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Stability I: +1 bonus grace pulse (9 total)."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“稳定性 I”：+1 额外宽限脉冲（总计 9 个）。"
+
+#: ./items.json
+msgid "Surreal Shield"
+msgid_plural "Surreal Shields"
+msgstr[0] "超现实之盾"
+
+#. ~ Description for {'str': 'Surreal Shield'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Stability II: +2 total bonus grace pulses (10 total)."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“稳定性 II”：总计 +2 额外宽限脉冲（总计 10 个）。"
+
+#: ./items.json
+msgid "Warpstream Plating"
+msgid_plural "Warpstream Platings"
+msgstr[0] "跃迁流护甲板"
+
+#. ~ Description for {'str': 'Warpstream Plating'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Stability III: +3 total bonus grace pulses (11 total)."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“稳定性 III”：总计 +3 额外宽限脉冲（总计 11 个）。"
+
+#. ~ Description for {'str': 'Scouting Lens', 'str_pl': 'Scouting Lenses'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Scouting I: Reveals a 3x3 area around your landing zone."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“侦察 I”：显露着陆点周围 3x3 区域。"
+
+#. ~ Description for {'str': 'Scouting Scope'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Scouting II: Reveals a 5x5 area around your landing zone."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“侦察 II”：显露着陆点周围 5x5 区域。"
+
+#. ~ Description for {'str': 'Escape Charm'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Multiple Exits: Two return obelisks will spawn per expedition."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“多重撤离点”：每次远征将生成两座返程方尖碑。"
+
+#. ~ Description for {'str': 'Warped Hourglass', 'str_pl': 'Warped
+#. Hourglasses'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Large Expeditions: Double grace period and 125 token reward."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“大型远征”：双倍宽限期和 125 代币奖励。"
+
+#: ./items.json
+msgid "Watch of Flowing Time"
+msgid_plural "Watches of Flowing Time"
+msgstr[0] "流时怀表"
+
+#. ~ Description for {'str': 'Watch of Flowing Time', 'str_pl': 'Watches of
+#. Flowing Time'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Extended Expeditions: Triple grace period and 200 token reward."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“加长远征”：三倍宽限期和 200 代币奖励。"
+
+#: ./items.json
+msgid "Basement Locator"
+msgid_plural "Basement Locators"
+msgstr[0] "地下室定位器"
+
+#. ~ Description for {'str': 'Basement Locator'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Basement Starts: Begin expeditions in underground basements."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“地下室起点”：在地下室开始远征。"
+
+#: ./items.json
+msgid "Rooftop Locator"
+msgid_plural "Rooftop Locators"
+msgstr[0] "屋顶定位器"
+
+#. ~ Description for {'str': 'Rooftop Locator'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Rooftop Starts: Begin expeditions on building rooftops."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“屋顶起点”：在建筑屋顶开始远征。"
+
+#: ./items.json
+msgid "Laboratory Locator"
+msgid_plural "Laboratory Locators"
+msgstr[0] "实验室定位器"
+
+#. ~ Description for {'str': 'Laboratory Locator'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Lab Starts: Begin expeditions in underground science labs. Requires a Labs Catalyst each time."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“实验室起点”：在地下科学实验室开始远征。每次都需要消耗一个实验室催化剂。"
+
+#: ./items.json
+msgid "Higher Viewpoint"
+msgid_plural "Higher Viewpoints"
+msgstr[0] "更高视点"
+
+#. ~ Description for {'str': 'Higher Viewpoint'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Scouting Clairvoyance I: See everything near you for 20 seconds when beginning an expedition."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“侦察透视 I”：开始远征时，在 20 秒内看见你周围的一切。"
+
+#: ./items.json
+msgid "All-Seeing Effigy"
+msgid_plural "All-Seeing Effigies"
+msgstr[0] "全视雕像"
+
+#. ~ Description for {'str': 'All-Seeing Effigy', 'str_pl': 'All-Seeing
+#. Effigies'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Scouting Clairvoyance II: See everything near you for 60 seconds when beginning an expedition."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“侦察透视 II”：开始远征时，在 60 秒内看见你周围的一切。"
+
+#: ./items.json
+msgid "Entry-level Contract"
+msgid_plural "Entry-level Contracts"
+msgstr[0] "入门契约"
+
+#. ~ Description for {'str': 'Entry-level Contract'}
+#: ./items.json
+msgid "A contract signed in ink, showing the holder's will to fight. Activate near the Heart of the Island to unlock Expedition Missions: Every expedition now offers 1 randomly assigned bonus mission, which rewards warp shards on completion."
+msgstr "一份用墨水签署的契约，体现了持有者的战斗意志。在浮空岛之心附近激活以解锁“远征任务”：每次远征现在会提供 1 个随机分配的额外任务，完成后奖励跃迁碎片。"
+
+#: ./items.json
+msgid "Survivor's Contract"
+msgid_plural "Survivor's Contracts"
+msgstr[0] "幸存者契约"
+
+#. ~ Description for {'str': "Survivor's Contract"}
+#: ./items.json
+msgid "A contract signed in zombie blood, proving the holder to be a true survivor. Activate near the Heart of the Island to unlock Two Missions: Every expedition now offers 2 randomly assigned bonus missions."
+msgstr "一份用丧尸之血签署的契约，证明持有者是真正的幸存者。在浮空岛之心附近激活以解锁“双倍任务”：每次远征现在会提供 2 个随机分配的额外任务。"
+
+#: ./items.json
+msgid "Mercenary's Contract"
+msgid_plural "Mercenary's Contracts"
+msgstr[0] "佣兵契约"
+
+#. ~ Description for {'str': "Mercenary's Contract"}
+#: ./items.json
+msgid "A contract lined with gunpowder and gold. Whoever signed this must be a seasoned operator. Activate near the Heart of the Island to unlock Three Missions: Every expedition now offers 3 randomly assigned bonus missions."
+msgstr "一份镶嵌着火药与黄金的契约，签署它的人必是身经百战的老手。在浮空岛之心附近激活以解锁“三重任务”：每次远征现在会提供 3 个随机分配的额外任务。"
+
+#: ./items.json
+msgid "Artisan's Contract"
+msgid_plural "Artisan's Contracts"
+msgstr[0] "工匠契约"
+
+#. ~ Description for {'str': "Artisan's Contract"}
+#: ./items.json
+msgid "A finely-crafted contract, demonstrating that the holder can create as well as destroy. Activate near the Heart of the Island to unlock Four Missions: Every expedition now offers 4 randomly assigned bonus missions."
+msgstr "一份制作精良的契约，表明持有者既能毁灭也能创造。在浮空岛之心附近激活以解锁“四重任务”：每次远征现在会提供 4 个随机分配的额外任务。"
+
+#: ./items.json
+msgid "Post-human's Contract"
+msgid_plural "Post-human's Contracts"
+msgstr[0] "超人类契约"
+
+#. ~ Description for {'str': "Post-human's Contract"}
+#: ./items.json
+msgid "A contract built from futuristic materials, proving that the holder is beyond human. Activate near the Heart of the Island to unlock Five Missions: Every expedition now offers 5 randomly assigned bonus missions."
+msgstr "一份由未来材料制成的契约，证明持有者已超越凡人。在浮空岛之心附近激活以解锁“五重任务”：每次远征现在会提供 5 个随机分配的额外任务。"
+
+#: ./items.json
+msgid "Ordinator's Sigil"
+msgid_plural "Ordinator's Sigils"
+msgstr[0] "裁定者印记"
+
+#. ~ Description for {'str': "Ordinator's Sigil"}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Harder Missions: More challenging bonus missions with greater rewards become available."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“更难任务”：开放更具挑战性、奖励更丰厚的额外任务。"
+
+#: ./items.json
+msgid "Will of the Island"
+msgid_plural "Will of the Island"
+msgstr[0] "浮空岛之意志"
+
+#. ~ Description for {'str_sp': 'Will of the Island'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Hardest Missions: The most dangerous bonus missions with the greatest rewards become available."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“最难任务”：开放最危险、奖励最丰厚的额外任务。"
+
+#: ./items.json
+msgid "Vengeance of the Island"
+msgid_plural "Vengeance of the Island"
+msgstr[0] "浮空岛之复仇"
+
+#. ~ Description for {'str_sp': 'Vengeance of the Island'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Slaughter Missions: A special mission will be assigned during each expedition, rewarding warp shards for killing specific types of enemies."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“屠戮任务”：每次远征都会分配一个特殊任务，击杀特定类型的敌人即可获得跃迁碎片奖励。"
+
+#: ./items.json
+msgid "Inverted Gravity Bubble"
+msgid_plural "Inverted Gravity Bubbles"
+msgstr[0] "反重力气泡"
+
+#. ~ Description for {'str': 'Inverted Gravity Bubble'}
+#: ./items.json
+msgid "This strange metaphysical artifact will empower the island and unlock a permanent upgrade. Activate near the Heart of the Island to unlock Landing Flight: While under the warpcloak effect on landing, you gain the power of flight for 60 seconds."
+msgstr "这件奇异的形而上神器将为浮空岛赋能并解锁一项永久升级。在浮空岛之心附近激活以解锁“着陆飞行”：着陆时处于跃迁隐匿效果期间，你将获得持续 60 秒的飞行能力。"
+
+#: ./items.json
+msgid "quickheal pill"
+msgid_plural "quickheal pills"
+msgstr[0] "速愈药丸"
+
+#. ~ Description for {'str': 'quickheal pill'}
+#: ./items.json
+msgid "This pseudomagical pill will heal all your damaged parts, but only if consumed while on your sanctuary island. No reason to bring this into the field."
+msgstr "这颗仿佛带有魔力的药丸可以治愈你所有受损的部位，但只有在你的避难所浮空岛上服用才有效。没必要把它带到地面上。"
+
+#: ./items.json
+msgid "earthbound pill"
+msgid_plural "earthbound pills"
+msgstr[0] "滞地药丸"
+
+#. ~ Description for {'str': 'earthbound pill'}
+#: ./items.json
+msgid "This pseudomagical pill extends the amount of time you can stay earthside by 4 pulses, or about 50% of a normal trip. They're precious, but should help buy time for a difficult extract."
+msgstr "这颗仿佛带有魔力的药丸能将你在地面停留的时间延长 4 个跃迁脉冲，大约相当于一次普通行程的 50%。它们非常珍贵，但在艰难撤离时能为你争取宝贵时间。"
+
+#: ./items.json
+msgid "homeward mote"
+msgid_plural "homeward motes"
+msgstr[0] "归途微粒"
+
+#. ~ Description for {'str': 'homeward mote'}
+#: ./items.json
+msgid ""
+"Though visibly little more than a glowing dustbunny, this strange ethereal mote of warp essence reveals, on closer inspection, something more. A tiny, twisting, half-visible thread of shimmering bluish-purple trails away into the sky and far out of sight, unimpeded by any obstacles.\n"
+"\n"
+"Taking this rare and valuable artifact with you on an expedition is essentially buying life insurance. If you die with this mote in your inventory, you will instead be restored to full health and brought home WITH all items and equipment carried. But this effect will only last for a single expedition. Even if you extract safely, any and all motes carried on your person when you return home will be DESTROYED."
+msgstr ""
+"乍一看它不过是一团发光的灰尘绒球，但仔细观察后，这颗奇异的以太跃迁精华微粒却另有玄机。一条细小、扭曲、若隐若现的蓝紫色微光丝线从中拖曳而出，笔直伸向天空直至消失在视线尽头，不受任何障碍物阻挡。\n"
+"\n"
+"带着这件稀有而珍贵的神器去远征，本质上就是买了一份人寿保险。如果你在背包里携带着这颗微粒时死亡，你不仅不会死，还会恢复满状态并连同身上所有物品和装备一起被送回家。但这个效果仅持续一次远征。即使你安全撤离，返回浮空岛时随身携带的所有归途微粒都会被摧毁。"
+
+#: ./items.json
+msgid "skyward beacon"
+msgid_plural "skyward beacons"
+msgstr[0] "升空信标"
+
+#. ~ Description for {'str': 'skyward beacon'}
+#: ./items.json
+msgid "This smooth purplish sphere seems like it wants to rise right out of your hand. If you activate it, you will return directly to the island with everything you are carrying."
+msgstr "这颗光滑的紫色球体仿佛随时想从你手中升起。激活它，你就会带着身上所有的东西直接返回浮空岛。"
+
+#: ./items.json
+msgid "warp status crystal"
+msgid_plural "warp status crystals"
+msgstr[0] "跃迁状态水晶"
+
+#. ~ Description for {'str': 'warp status crystal'}
+#: ./items.json
+msgid "A small crystalline orb that pulses with a faint inner light. When activated, it displays detailed information about your current warp status, including pulse count, time remaining, and the effects that will occur at each stage of warp sickness."
+msgstr "一颗微小的水晶球体，内部闪烁着微弱的脉冲光芒。激活后，它会显示你当前跃迁状态的详细信息，包括脉冲计数、剩余时间以及跃迁病各阶段会产生的效果。"
+
+#: ./items.json
+msgid "warped animal teleporter"
+msgid_plural "warped animal teleporters"
+msgstr[0] "跃迁动物传送器"
+
+#. ~ Description for {'str': 'warped animal teleporter'}
+#: ./items.json
+msgid "A hand-sized device with a shimmering portal at its core. Unlike a normal pet carrier, this device doesn't store the animal inside - it warps them directly to your sanctuary island, bypassing any weight limitations. Activate near a friendly creature to send it home. The creature will appear at your island when you return from your expedition."
+msgstr "一个手掌大小的装置，核心处闪烁着一道传送门。与普通的宠物笼不同，这个装置不会把动物装在里面——它会无视任何重量限制，直接将动物跃迁到你的避难所浮空岛。在友好的生物附近激活它即可将其送回家。当你从远征返回时，该生物就会出现在你的浮空岛上。"
+
+#: ./items.json
+msgid "warp home focus"
+msgid_plural "warp home foci"
+msgstr[0] "跃迁归途法器"
+
+#. ~ Description for {'str': 'warp home focus', 'str_pl': 'warp home foci'}
+#: ./items.json
+msgid ""
+"A small crystalline focus imbued with the power of warp. When activated during an expedition, it can teleport you directly back to your sanctuary island. This item is NOT consumed on use.\n"
+"\n"
+"Behavior depends on your difficulty settings:\n"
+"- Free mode: Works instantly\n"
+"- Shard mode: Costs 1 warp shard, cannot use near enemies\n"
+"- Other modes: Does not function (use Skyward Beacon or find extraction)"
+msgstr ""
+"一枚蕴含跃迁能量的小型水晶法器。在远征中激活它，可以直接将你传送回避难所浮空岛。此物品在使用后不会被消耗。\n"
+"\n"
+"具体行为取决于你的难度设置：\n"
+"- 免费模式：立即生效\n"
+"- 碎片模式：消耗 1 个跃迁碎片，不能在敌人附近使用\n"
+"- 其他模式：无法使用（请使用升空信标或寻找撤离点）"
+
+#: ./items.json
+msgid "healing salve"
+msgid_plural "healing salves"
+msgstr[0] "愈合药膏"
+
+#. ~ Description for {'str': 'healing salve'}
+#: ./items.json
+msgid "A lump of purplish goo, smooth but yielding, sculptable like clay. If you rub it on a wound, it will immediately heal some of the damage you have taken, but the air of the lower world destabilizes its structure and it will only last a single trip to the surface."
+msgstr "一团紫色的黏稠膏体，光滑而柔软，像黏土一样可以塑形。将其涂抹在伤口上会立即治愈你受到的部分伤害，但下界的空气会破坏它的结构稳定性，因此它只能撑过一次前往地面的旅程。"
+
+#: ./items.json
+msgid "warp raft token"
+msgid_plural "warp raft tokens"
+msgstr[0] "跃迁木筏代币"
+
+#. ~ Use action unfold_vehicle.unfold_msg for {'str': 'warp raft token'}.
+#: ./items.json
+msgid "The token dissolves into swirling energy that coalesces into a shimmering raft!"
+msgstr "代币溶解在旋转的能量中，凝聚成一艘闪烁着微光的木筏！"
+
+#. ~ Description for {'str': 'warp raft token'}
+#: ./items.json
+msgid "A small token that pulses with aquatic energy. When activated, it unfolds into a small, slow raft."
+msgstr "一枚闪烁着水系能量脉冲的小型代币。激活后会展开成一艘小巧而缓慢的木筏。"
+
+#: ./items.json
+msgid "wood-floor tokens"
+msgid_plural "wood-floor tokens"
+msgstr[0] "木地板代币"
+
+#. ~ Description for {'str_sp': 'wood-floor tokens'}
+#: ./items.json
+msgid "A group of small squares of wood, smooth and polished. You can use them to transform a section of flooring into interlocking wooden planks."
+msgstr "一组光滑且打磨精致的小木块。你可以用它们将一片地板转化为互锁的木板。"
+
+#: ./items.json
+msgid "flagstone tokens"
+msgid_plural "flagstone tokens"
+msgstr[0] "石板代币"
+
+#. ~ Description for {'str_sp': 'flagstone tokens'}
+#: ./items.json
+msgid "A group of small stones, rough to the touch. You can use them to transform a section of flooring into mortared flagstones."
+msgstr "一组摸起来粗糙的小石块。你可以用它们将一片地板转化为灰泥砌成的石板地。"
+
+#: ./items.json
+msgid "sand tokens"
+msgid_plural "sand tokens"
+msgstr[0] "沙子代币"
+
+#. ~ Description for {'str_sp': 'sand tokens'}
+#: ./items.json
+msgid "A group of small yellow stones, gritty to the touch yet seemingly nothing ever rubs off. You can use them to transform a section of flooring into fine sand."
+msgstr "一组黄色的小石子，摸起来有颗粒感，但似乎怎么也搓不掉渣。你可以用它们将一片地板转化为细沙。"
+
+#: ./items.json
+msgid "Personal Sunblock"
+msgid_plural "Personal Sunblocks"
+msgstr[0] "个人防晒屏障"
+
+#. ~ Description for {'str': 'Personal Sunblock'}
+#: ./items.json
+msgid "The island is protecting you against the sun as long as you are on it."
+msgstr "只要你待在浮空岛上，岛屿就会保护你免受烈日暴晒。"
+
+#: ./items.json
+msgid "Personal Windblock"
+msgid_plural "Personal Windblocks"
+msgstr[0] "个人防风屏障"
+
+#. ~ Description for {'str': 'Personal Windblock'}
+#: ./items.json
+msgid "The island is protecting you against the winds as long as you are on it."
+msgstr "只要你待在浮空岛上，岛屿就会保护你免受强风侵袭。"
+
+#: ./iuse.json
+msgid "Initiate warp expedition"
+msgstr "发起跃迁远征"
+
+#: ./iuse.json
+msgid "Return home"
+msgstr "返回家园"
+
+#: ./iuse.json
+msgid "Access Heart of the Island"
+msgstr "访问浮空岛之心"
+
+#: ./iuse.json
+msgid "Activate Proof of Determination"
+msgstr "激活决心之证"
+
+#: ./iuse.json
+msgid "Activate Proof of Mastery"
+msgstr "激活精通之证"
+
+#: ./iuse.json
+msgid "Unlock Stability I"
+msgstr "解锁稳定性 I"
+
+#: ./iuse.json
+msgid "Unlock Stability II"
+msgstr "解锁稳定性 II"
+
+#: ./iuse.json
+msgid "Unlock Stability III"
+msgstr "解锁稳定性 III"
+
+#: ./iuse.json
+msgid "Unlock Scouting I"
+msgstr "解锁侦察 I"
+
+#: ./iuse.json
+msgid "Unlock Scouting II"
+msgstr "解锁侦察 II"
+
+#: ./iuse.json
+msgid "Unlock Multiple Exits"
+msgstr "解锁多重撤离点"
+
+#: ./iuse.json
+msgid "Unlock Large Expeditions"
+msgstr "解锁大型远征"
+
+#: ./iuse.json
+msgid "Unlock Extended Expeditions"
+msgstr "解锁加长远征"
+
+#: ./iuse.json
+msgid "Unlock Basement Starts"
+msgstr "解锁地下室起点"
+
+#: ./iuse.json
+msgid "Unlock Rooftop Starts"
+msgstr "解锁屋顶起点"
+
+#: ./iuse.json
+msgid "Unlock Lab Starts"
+msgstr "解锁实验室起点"
+
+#: ./iuse.json
+msgid "Heal all wounds"
+msgstr "治愈所有伤口"
+
+#: ./iuse.json
+msgid "Extend expedition time"
+msgstr "延长远征时间"
+
+#: ./iuse.json
+msgid "Return to the sky"
+msgstr "返回天空"
+
+#: ./iuse.json
+msgid "Check warp status"
+msgstr "检查跃迁状态"
+
+#: ./iuse.json
+msgid "Warp creature home"
+msgstr "将生物跃迁回家"
+
+#: ./iuse.json
+msgid "Cast Warp Home"
+msgstr "施放跃迁归途"
+
+#: ./iuse.json
+msgid "Unlock Scouting Clairvoyance I"
+msgstr "解锁侦察透视 I"
+
+#: ./iuse.json
+msgid "Unlock Scouting Clairvoyance II"
+msgstr "解锁侦察透视 II"
+
+#: ./iuse.json
+msgid "Unlock Bonus Missions I"
+msgstr "解锁额外任务 I"
+
+#: ./iuse.json
+msgid "Unlock Bonus Missions II"
+msgstr "解锁额外任务 II"
+
+#: ./iuse.json
+msgid "Unlock Bonus Missions III"
+msgstr "解锁额外任务 III"
+
+#: ./iuse.json
+msgid "Unlock Bonus Missions IV"
+msgstr "解锁额外任务 IV"
+
+#: ./iuse.json
+msgid "Unlock Bonus Missions V"
+msgstr "解锁额外任务 V"
+
+#: ./iuse.json
+msgid "Unlock Harder Missions"
+msgstr "解锁更难任务"
+
+#: ./iuse.json
+msgid "Unlock Hardest Missions"
+msgstr "解锁最难任务"
+
+#: ./iuse.json
+msgid "Unlock Slaughter Missions"
+msgstr "解锁屠戮任务"
+
+#: ./iuse.json
+msgid "Unlock Landing Flight"
+msgstr "解锁着陆飞行"
+
+#: ./iuse.json
+msgid "Imprint on Autodoc"
+msgstr "拓印自动医疗机"
+
+#: ./iuse.json
+msgid "Imprint on Autodoc Couch"
+msgstr "拓印自动医疗机躺椅"
+
+#: ./iuse.json
+msgid "Imprint on Nanofabricator"
+msgstr "拓印纳米制造机"
+
+#: ./iuse.json
+msgid "Imprint on Nanofabricator Control Panel"
+msgstr "拓印纳米制造机控制面板"
+
+#: ./iuse.json
+msgid "Imprint on CVD Machine"
+msgstr "拓印CVD机"
+
+#: ./iuse.json
+msgid "Imprint on CVD Control Panel"
+msgstr "拓印CVD控制面板"
+
+#: ./iuse.lua
+#, c-format
+msgid "You need to be standing next to a working %s to imprint this copyplate."
+msgstr "你需要站在正常运转的%s旁才能拓印这张拓印板。"
+
+#: ./iuse.lua
+#, c-format
+msgid "The copyplate hums and glows as it absorbs the %s's schematics!"
+msgstr "拓印板嗡嗡作响并泛起微光，吸收了%s的蓝图！"
+
+#: ./iuse.lua
+#, c-format
+msgid "You now have an activated %s copyplate."
+msgstr "你现在拥有了一张已激活的%s拓印板。"
+
+#: ./iuse.lua
+msgid "Autodoc"
+msgstr "自动医疗机"
+
+#: ./iuse.lua
+msgid "Autodoc Couch"
+msgstr "自动医疗机躺椅"
+
+#: ./iuse.lua
+msgid "Nanofabricator"
+msgstr "纳米制造机"
+
+#: ./iuse.lua
+msgid "Nanofabricator Control Panel"
+msgstr "纳米制造机控制面板"
+
+#: ./iuse.lua
+msgid "CVD Machine"
+msgstr "CVD机"
+
+#: ./iuse.lua
+msgid "CVD Control Panel"
+msgstr "CVD控制面板"
+
+#: ./main.lua
+msgid "The quickheal pill only works on your sanctuary island."
+msgstr "速愈药丸只能在你的庇护岛上使用。"
+
+#: ./main.lua
+msgid "A warm sensation washes over you as your wounds heal."
+msgstr "一股暖流涌遍全身，你的伤口开始愈合。"
+
+#: ./main.lua
+msgid "You're not on an expedition. Save this for when you need more time earthside."
+msgstr "你当前不在远征中。把它留到你在地面需要更多时间的时候再用吧。"
+
+#: ./main.lua
+msgid "The pill dissolves on your tongue. You feel the warp's grip on you loosen. (+4 pulses of time)"
+msgstr "药丸在你的舌尖融化。你感到跃迁对你的束缚有所松动。（+4 次脉冲时间）"
+
+#: ./main.lua
+msgid "The focus pulses weakly but cannot establish a connection."
+msgstr "焦点微微闪烁，但无法建立连接。"
+
+#: ./main.lua
+msgid "Your difficulty settings require a Skyward Beacon or extraction point."
+msgstr "你当前的难度设置需要使用升空信标或撤离点。"
+
+#: ./main.lua
+msgid "You're already home. The focus has no effect here."
+msgstr "你已经在家里了。焦点在这里没有效果。"
+
+#: ./main.lua
+msgid "Hostile creatures nearby disrupt the focus's energy. You cannot use it here!"
+msgstr "附近的敌对生物干扰了焦点的能量。你无法在这里使用它！"
+
+#: ./main.lua
+msgid "The focus requires a warp shard to activate!"
+msgstr "激活焦点需要一块跃迁碎片！"
+
+#: ./main.lua
+msgid "The focus flares with brilliant light. You feel yourself being pulled skyward..."
+msgstr "焦点爆发出耀眼的光芒。你感到自己正被拉向高空……"
+
+#: ./main.lua
+msgid "A warp shard crumbles to dust as the focus activates!"
+msgstr "随着焦点激活，一块跃迁碎片化作了尘埃！"
+
+#: ./main.lua
+msgid "The beacon flickers weakly but nothing happens. Emergency returns are disabled."
+msgstr "信标微弱地闪烁着，但什么也没有发生。紧急返航已被禁用。"
+
+#: ./main.lua
+msgid "You must find an extraction point (return obelisk) to escape."
+msgstr "你必须找到一个撤离点（返航方尖碑）才能逃离。"
+
+#: ./main.lua
+msgid "You're already home. The beacon has no effect here."
+msgstr "你已经在家里了。信标在这里没有效果。"
+
+#: ./main.lua
+msgid "The beacon flares with brilliant light. You feel yourself being pulled skyward..."
+msgstr "信标爆发出耀眼的光芒。你感到自己正被拉向高空……"
+
+#: ./main.lua
+msgid "Warp Status Crystal"
+msgstr "跃迁状态水晶"
+
+#: ./main.lua
+#, c-format
+msgid ""
+"Grace Period: %d pulses\n"
+"\n"
+msgstr ""
+"宽限期：%d 次脉冲\n"
+"\n"
+
+#: ./main.lua
+#, c-format
+msgid ""
+"Current Pulse: %d\n"
+msgstr ""
+"当前脉冲：%d\n"
+
+#: ./main.lua
+#, c-format
+msgid ""
+"Pulse Interval: %d minutes\n"
+msgstr ""
+"脉冲间隔：%d 分钟\n"
+
+#: ./main.lua
+#, c-format
+msgid ""
+"Difficulty: %s\n"
+msgstr ""
+"难度：%s\n"
+
+#: ./main.lua
+#, c-format
+msgid ""
+"Current Expedition: %s\n"
+msgstr ""
+"当前远征：%s\n"
+
+#: ./main.lua
+#, c-format
+msgid "Pulses until disintegration: %d"
+msgstr "距瓦解剩余脉冲：%d"
+
+#: ./main.lua
+#, c-format
+msgid ""
+"STATUS: %s (Intensity %d/%d)\n"
+msgstr ""
+"状态：%s（强度 %d/%d）\n"
+
+#: ./main.lua
+#, c-format
+msgid "Time until sickness begins: ~%d minutes"
+msgstr "距发病时间：约 %d 分钟"
+
+#: ./main.lua ./warp_sickness.lua
+#, c-format
+msgid ""
+"Safe pulses remaining: %d\n"
+msgstr ""
+"剩余安全脉冲：%d\n"
+
+#: ./main.lua
+msgid ""
+"STATUS: STABLE\n"
+msgstr ""
+"状态：稳定\n"
+
+#: ./main.lua
+msgid "Stage 1: Warp Stability"
+msgstr "阶段 1：跃迁稳定"
+
+#: ./main.lua
+msgid "Grace period. No effects. You feel fine."
+msgstr "宽限期内。无不良影响。你感觉良好。"
+
+#: ./main.lua
+msgid "Stage 2: Warp Sickness"
+msgstr "阶段 2：跃迁病"
+
+#: ./main.lua
+msgid "Intensity 1. -2 to all stats. Mild discomfort."
+msgstr "强度 1。全属性 -2。轻微不适。"
+
+#: ./main.lua
+msgid "Stage 3: Warp Nausea"
+msgstr "阶段 3：跃迁恶心"
+
+#: ./main.lua
+msgid "Intensity 2. -4 to all stats. Growing pain."
+msgstr "强度 2。全属性 -4。疼痛加剧。"
+
+#: ./main.lua
+msgid "Stage 4: Warp Debilitation"
+msgstr "阶段 4：跃迁虚弱"
+
+#: ./main.lua
+msgid "Intensity 3. -6 to all stats. Severely impaired."
+msgstr "强度 3。全属性 -6。行动严重受阻。"
+
+#: ./main.lua
+msgid "Stage 5: Warp Necrosis"
+msgstr "阶段 5：跃迁坏死"
+
+#: ./main.lua
+msgid "Intensity 4. -8 to all stats. Body failing."
+msgstr "强度 4。全属性 -8。身体机能衰退。"
+
+#: ./main.lua
+msgid "Stage 6: Warp Disintegration!"
+msgstr "阶段 6：跃迁瓦解！"
+
+#: ./main.lua
+msgid "Intensity 5+. -10+ to stats. Constant damage. DEATH IMMINENT."
+msgstr "强度 5+。全属性 -10+。持续受到伤害。死亡迫在眉睫。"
+
+#: ./main.lua
+msgid ""
+"You are HOME SAFE on your sanctuary island.\n"
+"\n"
+"The warp has no hold on you here."
+msgstr ""
+"你正安全地待在你的庇护岛家中。\n"
+"\n"
+"在这里，跃迁无法影响你。"
+
+#: ./main.lua
+msgid "You need to set your home location first by using the warp obelisk."
+msgstr "你需要先使用跃迁方尖碑设置你的家园位置。"
+
+#: ./main.lua
+msgid "Select a creature to warp home:"
+msgstr "选择要跃迁回家的生物："
+
+#: ./main.lua ./teleport.lua
+msgid "Cancelled."
+msgstr "已取消。"
+
+#: ./main.lua
+msgid "There's no creature there."
+msgstr "那里没有生物。"
+
+#: ./main.lua
+#, c-format
+msgid "The %s avoids your attempt to warp it!"
+msgstr "%s躲开了你的跃迁尝试！"
+
+#: ./main.lua
+#, c-format
+msgid "The %s vanishes in a shimmer of light, warped to your island!"
+msgstr "%s在微光中消失，被跃迁到了你的浮空岛上！"
+
+#: ./main.lua
+#, c-format
+msgid "Animals queued for arrival: %d"
+msgstr "等待抵达的动物：%d"
+
+#: ./main.lua
+msgid "Sky Islands PoC loaded! Use warp remote to start."
+msgstr "浮空岛概念验证版已加载！使用跃迁遥控器开始。"
+
+#: ./main.lua
+msgid "Resuming expedition..."
+msgstr "正在继续远征……"
+
+#: ./main.lua
+msgid "The homeward mote flares brilliantly, yanking you from death's grasp!"
+msgstr "归乡微粒爆发出耀眼的光芒，把你从死亡边缘拽了回来！"
+
+#: ./main.lua
+msgid "You arrive home alive, with all your belongings intact."
+msgstr "你活着回到了家，所有随身物品完好无损。"
+
+#: ./mapgen_sky_island.json
+msgid "sky island"
+msgstr "浮空岛"
+
+#: ./missions.json
+msgid "RAID: Reach the exit portal!"
+msgstr "突袭：抵达撤离传送门！"
+
+#. ~ Description for mission '{'str': 'RAID: Reach the exit portal!'}'
+#: ./missions.json
+msgid "If you want to get home with your stuff, you'll need to reach the nearby exit portal. It's the only thing that can bring you back to your sanctuary island in one piece."
+msgstr "如果你想带着物资安全回家，就必须抵达附近的撤离传送门。那是唯一能让你完好无损地返回庇护岛的东西。"
+
+#: ./missions.json
+msgid "RAID: Kill 10 Zombies"
+msgstr "突袭：击杀 10 只丧尸"
+
+#. ~ Description for mission '{'str': 'RAID: Kill 10 Zombies'}'
+#: ./missions.json
+msgid "Zombies have absorbed latent energies which must be released. Kill at least 10 zombified creatures before returning to your sanctuary."
+msgstr "丧尸吸收了必须释放的潜在能量。在返回你的庇护所前，至少击杀 10 只丧尸化生物。"
+
+#: ./missions.json
+msgid "RAID: Kill 50 Zombies"
+msgstr "突袭：击杀 50 只丧尸"
+
+#. ~ Description for mission '{'str': 'RAID: Kill 50 Zombies'}'
+#: ./missions.json
+msgid "Zombies have absorbed latent energies which must be released. Kill at least 50 zombified creatures before returning to your sanctuary."
+msgstr "丧尸吸收了必须释放的潜在能量。在返回你的庇护所前，至少击杀 50 只丧尸化生物。"
+
+#: ./missions.json
+msgid "RAID: Kill 100 Zombies"
+msgstr "突袭：击杀 100 只丧尸"
+
+#. ~ Description for mission '{'str': 'RAID: Kill 100 Zombies'}'
+#: ./missions.json
+msgid "Zombies have absorbed latent energies which must be released. Kill at least 100 zombified creatures before returning to your sanctuary."
+msgstr "丧尸吸收了必须释放的潜在能量。在返回你的庇护所前，至少击杀 100 只丧尸化生物。"
+
+#: ./missions.json
+msgid "RAID: Kill a Mi-Go"
+msgstr "突袭：击杀一只米戈"
+
+#. ~ Description for mission '{'str': 'RAID: Kill a Mi-Go'}'
+#: ./missions.json
+msgid "The mi-go have absorbed latent energies which must be released. Kill at least one mi-go creature before returning to your sanctuary."
+msgstr "米戈吸收了必须释放的潜在能量。在返回你的庇护所前，至少击杀一只米戈生物。"
+
+#: ./missions.json
+msgid "RAID: Kill 3 Nether Creatures"
+msgstr "突袭：击杀 3 只异界生物"
+
+#. ~ Description for mission '{'str': 'RAID: Kill 3 Nether Creatures'}'
+#: ./missions.json
+msgid "A rift to another dimension has drained latent energies which must be released. Kill at least 3 nether-born creatures before returning to your sanctuary."
+msgstr "一道通往异次元的裂隙抽走了必须释放的潜在能量。在返回你的庇护所前，至少击杀 3 只异界生物。"
+
+#: ./missions.json
+msgid "RAID: Kill 5 Birds"
+msgstr "突袭：击杀 5 只鸟类"
+
+#. ~ Description for mission '{'str': 'RAID: Kill 5 Birds'}'
+#: ./missions.json
+msgid "Even the local wildlife has started absorbing latent warp energy. Kill at least 5 non-zombie birds before returning to your sanctuary."
+msgstr "就连当地野生动物也开始吸收潜在的跃迁能量了。在返回你的庇护所前，至少击杀 5 只非丧尸鸟类。"
+
+#: ./missions.json
+msgid "RAID: Kill 5 Mammals"
+msgstr "突袭：击杀 5 只哺乳动物"
+
+#. ~ Description for mission '{'str': 'RAID: Kill 5 Mammals'}'
+#: ./missions.json
+msgid "Even the local wildlife has started absorbing latent warp energy. Kill at least 5 non-zombie mammals before returning to your sanctuary."
+msgstr "就连当地野生动物也开始吸收潜在的跃迁能量了。在返回你的庇护所前，至少击杀 5 只非丧尸哺乳动物。"
+
+#: ./missions.json
+msgid "RAID: Find the warp shards!"
+msgstr "突袭：寻找跃迁碎片！"
+
+#. ~ Description for mission '{'str': 'RAID: Find the warp shards!'}'
+#: ./missions.json
+msgid "A very small cluster of warp energy has left shards behind at this location. All you need to do is find and retrieve them. There may be threats nearby, but unlike most tasks, no special guards are on-site. A minimal reward, but little risk."
+msgstr "一小簇跃迁能量在此处留下了碎片。你只需找到并回收它们即可。附近可能有威胁，但与大多数任务不同，现场没有特殊的守卫。报酬微薄，但风险很低。"
+
+#. ~ Mapgen creature name
+#: ./missions.json
+msgid "Marked"
+msgstr "已标记"
+
+#: ./missions.json
+msgid "RAID: Clear zombie cluster"
+msgstr "突袭：清除丧尸群"
+
+#. ~ Description for mission '{'str': 'RAID: Clear zombie cluster'}'
+#: ./missions.json
+msgid "A handful of zombies are congregating at a location where warp resonance is high. Clear them out for a minimal reward of warp shards."
+msgstr "一小群丧尸正聚集在跃迁共鸣强烈的地点。清除它们以获得微薄的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Clear zombie horde"
+msgstr "突袭：清除丧尸潮"
+
+#. ~ Description for mission '{'str': 'RAID: Clear zombie horde'}'
+#: ./missions.json
+msgid "A horde of low level zombies are congregating at a location where warp resonance is high. Clear them out for a small reward of warp shards."
+msgstr "一大群低级丧尸正聚集在跃迁共鸣强烈的地点。清除它们以获得少量的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Clear evolved zombies"
+msgstr "突袭：清除进化丧尸"
+
+#. ~ Description for mission '{'str': 'RAID: Clear evolved zombies'}'
+#: ./missions.json
+msgid "A swarm of evolved zombies are congregating at a location where warp resonance is high. Clear them out for a medium reward of warp shards."
+msgstr "一群进化丧尸正聚集在跃迁共鸣强烈的地点。清除它们以获得中等数量的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Clear evolved horde"
+msgstr "突袭：清除进化丧尸潮"
+
+#. ~ Description for mission '{'str': 'RAID: Clear evolved horde'}'
+#: ./missions.json
+msgid "A huge horde of evolved zombies are congregating at a location where warp resonance is high. Clear them out for a large reward of warp shards."
+msgstr "一大群进化丧尸正聚集在跃迁共鸣强烈的地点。清除它们以获得大量的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Clear fearsome zombies"
+msgstr "突袭：清除恐怖丧尸"
+
+#. ~ Description for mission '{'str': 'RAID: Clear fearsome zombies'}'
+#: ./missions.json
+msgid "A swarm of rather powerful zombies are congregating at a location where warp resonance is high. Clear them out for a large reward of warp shards."
+msgstr "一群相当强大的丧尸正聚集在跃迁共鸣强烈的地点。清除它们以获得大量的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Clear elite zombies"
+msgstr "突袭：清除精英丧尸"
+
+#. ~ Description for mission '{'str': 'RAID: Clear elite zombies'}'
+#: ./missions.json
+msgid "A swarm of extremely dangerous zombies are congregating at a location where warp resonance is high. Clear them out for a very large reward of warp shards."
+msgstr "一群极其危险的丧尸正聚集在跃迁共鸣强烈的地点。清除它们以获得非常丰厚的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Kill zombie lord"
+msgstr "突袭：击杀丧尸领主"
+
+#. ~ Description for mission '{'str': 'RAID: Kill zombie lord'}'
+#: ./missions.json
+msgid "A single supremely powerful zombie has been found at a location where warp resonance is high. Destroy it for a very large reward of warp shards."
+msgstr "在跃迁共鸣强烈的地点发现了一只无比强大的丧尸。消灭它以获得非常丰厚的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Kill zombie superteam"
+msgstr "突袭：击杀丧尸超级小队"
+
+#. ~ Description for mission '{'str': 'RAID: Kill zombie superteam'}'
+#: ./missions.json
+msgid "A team of supremely powerful zombies has been found at a location where warp resonance is high. Destroy it for a very large reward of warp shards."
+msgstr "在跃迁共鸣强烈的地点发现了一支无比强大的丧尸小队。消灭它们以获得非常丰厚的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Kill zombie leader + swarm"
+msgstr "突袭：击杀丧尸首领及尸群"
+
+#. ~ Description for mission '{'str': 'RAID: Kill zombie leader + swarm'}'
+#: ./missions.json
+msgid "A supremely powerful zombie has been found at a location where warp resonance is high. Be warned that it will be accompanied by an elite swarm! Destroy them all for a huge reward of warp shards."
+msgstr "在跃迁共鸣强烈的地点发现了一只无比强大的丧尸。警告：它将伴有一支精英尸群！消灭它们以获得巨额跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Kill horde lord"
+msgstr "突袭：击杀尸潮领主"
+
+#. ~ Description for mission '{'str': 'RAID: Kill horde lord'}'
+#: ./missions.json
+msgid "A supremely powerful zombie has been found at a location where warp resonance is high. Be warned that it will be accompanied by a massive horde of weaker zombies! Destroy them all for a huge reward of warp shards."
+msgstr "在跃迁共鸣强烈的地点发现了一只无比强大的丧尸。警告：它将伴有一大群较弱的丧尸潮！消灭它们以获得巨额跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Clear mi-go threat"
+msgstr "突袭：清除米戈威胁"
+
+#. ~ Description for mission '{'str': 'RAID: Clear mi-go threat'}'
+#. ~ Description for mission '{'str': 'RAID: Kill mi-go overlord'}'
+#: ./missions.json
+msgid "A group of lethal mi-gos are draining a location where warp resonance is high. Destroy them all for a very large reward of warp shards."
+msgstr "一群致命的米戈正在抽取一处跃迁共鸣强烈地点的能量。消灭它们以获得非常丰厚的跃迁碎片奖励。"
+
+#: ./missions.json
+msgid "RAID: Kill mi-go overlord"
+msgstr "突袭：击杀米戈霸主"
+
+#: ./missions.lua
+#, c-format
+msgid "You completed a mission and were rewarded with %d warp shard%s."
+msgstr "你完成了一项任务，获得了 %d 块跃迁碎片%s。"
+
+#: ./missions.lua
+msgid "Another exit portal has also been detected!"
+msgstr "还检测到了另一个撤离传送门！"
+
+#: ./missions.lua
+msgid "Mission: Reach the exit portal!"
+msgstr "任务：抵达撤离传送门！"
+
+#: ./missions.lua
+msgid "Find the warp shards"
+msgstr "寻找跃迁碎片"
+
+#: ./missions.lua
+msgid "Clear zombie cluster"
+msgstr "清除丧尸群"
+
+#: ./missions.lua
+msgid "Clear zombie horde"
+msgstr "清除丧尸潮"
+
+#: ./missions.lua
+msgid "Clear fearsome zombies"
+msgstr "清除恐怖丧尸"
+
+#: ./missions.lua
+msgid "Clear elite zombies"
+msgstr "清除精英丧尸"
+
+#: ./missions.lua
+msgid "Kill zombie lord"
+msgstr "击杀丧尸领主"
+
+#: ./missions.lua
+msgid "Clear mi-go threat"
+msgstr "清除米戈威胁"
+
+#: ./missions.lua
+msgid "Clear evolved zombies"
+msgstr "清除进化丧尸"
+
+#: ./missions.lua
+msgid "Clear evolved horde"
+msgstr "清除进化丧尸潮"
+
+#: ./missions.lua
+msgid "Kill zombie leader + swarm"
+msgstr "击杀丧尸首领及尸群"
+
+#: ./missions.lua
+msgid "Kill horde lord"
+msgstr "击杀尸潮领主"
+
+#: ./missions.lua
+msgid "Kill zombie superteam"
+msgstr "击杀丧尸超级小队"
+
+#: ./missions.lua
+msgid "Kill mi-go overlord"
+msgstr "击杀米戈霸主"
+
+#: ./missions.lua
+#, c-format
+msgid "Bonus Mission: %s!"
+msgstr "额外任务：%s！"
+
+#: ./missions.lua
+msgid "Kill 10 Zombies"
+msgstr "击杀 10 只丧尸"
+
+#: ./missions.lua
+msgid "Kill 50 Zombies"
+msgstr "击杀 50 只丧尸"
+
+#: ./missions.lua
+msgid "Kill 100 Zombies"
+msgstr "击杀 100 只丧尸"
+
+#: ./missions.lua
+msgid "Kill 5 Birds"
+msgstr "击杀 5 只鸟类"
+
+#: ./missions.lua
+msgid "Kill 5 Mammals"
+msgstr "击杀 5 只哺乳动物"
+
+#: ./missions.lua
+msgid "Kill a Mi-Go"
+msgstr "击杀一只米戈"
+
+#: ./missions.lua
+msgid "Kill 3 Nether Creatures"
+msgstr "击杀 3 只异界生物"
+
+#: ./missions.lua
+#, c-format
+msgid "Slaughter Mission: %s!"
+msgstr "屠杀任务：%s！"
+
+#: ./missions.lua
+#, c-format
+msgid "Mission failed: %s"
+msgstr "任务失败：%s"
+
+#: ./missions.lua
+#, c-format
+msgid "Mission completed: %s"
+msgstr "任务完成：%s"
+
+#: ./modinfo.json ./scenario.json
+msgid "Sky Island"
+msgstr "浮空岛"
+
+#. ~ Description for Sky Island
+#: ./modinfo.json
+msgid "Cataclysm BN port of the Sky Island mod. Raid-based gameplay inspired by Escape from Tarkov and Dark & Darker. This is a very early version!"
+msgstr "《浮空岛》（Sky Island）模组的《大灾变：明亮之夜》移植版。灵感源自《逃离塔科夫》和《Dark and Darker》的突袭制玩法。目前仍处于非常早期的版本！"
+
+#. ~ Crafting recipes category name
+#: ./recipe_categories.json
+msgid "WARP"
+msgstr "跃迁"
+
+#. ~ Crafting recipes subcategory all
+#: ./recipe_categories.json
+msgid "ALL"
+msgstr "全部"
+
+#. ~ Crafting recipes subcategory of 'WARP' category
+#: ./recipe_categories.json
+msgid "MATERIALS"
+msgstr "材料"
+
+#. ~ Crafting recipes subcategory of 'WARP' category
+#: ./recipe_categories.json
+msgid "UPGRADES"
+msgstr "升级"
+
+#. ~ Crafting recipes subcategory of 'WARP' category
+#: ./recipe_categories.json
+msgid "PROOFS"
+msgstr "凭证"
+
+#. ~ Scenario name for 'scenario_skyisland_warper'
+#: ./scenario.json
+msgctxt "scenario_male"
+msgid "Sky Island Warper"
+msgstr "浮空岛跃迁者"
+
+#. ~ Scenario name for 'scenario_skyisland_warper'
+#: ./scenario.json
+msgctxt "scenario_female"
+msgid "Sky Island Warper"
+msgstr "浮空岛跃迁者"
+
+#. ~ Scenario description for 'scenario_skyisland_warper'
+#: ./scenario.json
+msgctxt "scen_desc_male"
+msgid "As if the world ending wasn't enough, it seems some kind of extradimensional powers that be have taken an interest in you. You have been placed on a floating island high above the Earth, safe but isolated. Only by using the reality-bending powers of warp technology can you visit the world below in brief, randomly-targeted excursions. Venture down, gather supplies, and return with only what you can carry to upgrade your home base and your stash over time."
+msgstr "仿佛世界末日还不够糟糕似的，某种超维度存在似乎对你产生了兴趣。你被安置在一座高悬于地球之上的浮空岛中，这里安全却与世隔绝。唯有借助能扭曲现实的跃迁科技，你才能短暂而随机地前往下方世界进行探索。降落到地面，搜集物资，只能带回你随身携带的东西，借此一步步升级你的家园基地和储藏室。"
+
+#. ~ Scenario description for 'scenario_skyisland_warper'
+#: ./scenario.json
+msgctxt "scen_desc_female"
+msgid "As if the world ending wasn't enough, it seems some kind of extradimensional powers that be have taken an interest in you. You have been placed on a floating island high above the Earth, safe but isolated. Only by using the reality-bending powers of warp technology can you visit the world below in brief, randomly-targeted excursions. Venture down, gather supplies, and return with only what you can carry to upgrade your home base and your stash over time."
+msgstr "仿佛世界末日还不够糟糕似的，某种超维度存在似乎对你产生了兴趣。你被安置在一座高悬于地球之上的浮空岛中，这里安全却与世隔绝。唯有借助能扭曲现实的跃迁科技，你才能短暂而随机地前往下方世界进行探索。降落到地面，搜集物资，只能带回你随身携带的东西，借此一步步升级你的家园基地和储藏室。"
+
+#. ~ Scenario start_name for 'scenario_skyisland_warper'
+#: ./scenario.json
+msgctxt "start_name"
+msgid "Sky Island"
+msgstr "浮空岛"
+
+#: ./teleport.lua
+#, c-format
+msgid "%d items from the red room were teleported home with you!"
+msgstr "红色房间中的 %d 件物品已随你一同传送回家！"
+
+#: ./teleport.lua
+msgid "Quick Expedition"
+msgstr "快速远征"
+
+#: ./teleport.lua
+msgid "Normal time limit (2 hours grace). Exits will be close together."
+msgstr "正常时间限制（2小时宽限期）。撤离点彼此距离较近。"
+
+#: ./teleport.lua
+msgid "Large Expedition"
+msgstr "大型远征"
+
+#: ./teleport.lua
+msgid "Double time limit (4 hours grace). Exits scattered over wider area."
+msgstr "双倍时间限制（4小时宽限期）。撤离点分布在更广的区域。"
+
+#: ./teleport.lua
+msgid "Extended Expedition"
+msgstr "加长远征"
+
+#: ./teleport.lua
+msgid "Triple time limit (6 hours grace). Exits very far away."
+msgstr "三倍时间限制（6小时宽限期）。撤离点相距非常远。"
+
+#: ./teleport.lua
+msgid "Field"
+msgstr "旷野"
+
+#: ./teleport.lua
+msgid "Arrive in a barren field. Usually wilderness, but could be an empty lot in town."
+msgstr "抵达一片荒芜的空地。通常位于野外，但也可能是城镇中的一块空地。"
+
+#: ./teleport.lua
+msgid "Basement"
+msgstr "地下室"
+
+#: ./teleport.lua
+msgid "Arrive inside an underground basement. Usually suburbia."
+msgstr "抵达一处地下室内部。通常位于郊区。"
+
+#: ./teleport.lua
+msgid "Rooftop"
+msgstr "屋顶"
+
+#: ./teleport.lua
+msgid "Arrive on a building roof. Usually houses, one story up."
+msgstr "抵达建筑物屋顶。通常是二层民居的房顶。"
+
+#: ./teleport.lua
+msgid "Science Lab"
+msgstr "科学实验室"
+
+#: ./teleport.lua
+msgid "Arrive in a subterranean science lab. DANGEROUS! Costs 1 Labs Catalyst. You will be sealed inside - bring an exit strategy!"
+msgstr "抵达一处地下科学实验室。危险！需要消耗 1 个实验室催化剂。你将被封锁在内部——请务必准备好逃生手段！"
+
+#: ./teleport.lua
+msgid "ERROR: Could not enter the Sky Island pocket dimension."
+msgstr "错误：无法进入浮空岛口袋维度。"
+
+#: ./teleport.lua
+msgid "You feel reality shift around you..."
+msgstr "你感到周围的现实发生了扭曲……"
+
+#: ./teleport.lua
+msgid "ERROR: Could not return to the Sky Island home dimension."
+msgstr "错误：无法返回浮空岛家园维度。"
+
+#: ./teleport.lua
+#, c-format
+msgid "ERROR: Could not delete expedition dimension '%s'. It will be retried before the next expedition."
+msgstr "错误：无法删除远征维度“%s”。将在下次远征前重试。"
+
+#: ./teleport.lua
+msgid "Warp energy lifts you into the air!"
+msgstr "跃迁能量将你托举到空中！"
+
+#: ./teleport.lua
+msgid "Your feet touch the ground as the warp flight fades."
+msgstr "随着跃迁飞行消退，你的双脚重新落回地面。"
+
+#: ./teleport.lua
+#, c-format
+msgid "%d warped animal%s arrived at your island!"
+msgstr "%d 只跃迁动物%s抵达了你的浮空岛！"
+
+#: ./teleport.lua
+msgid "You are already on an expedition!"
+msgstr "你已经在进行远征了！"
+
+#: ./teleport.lua
+msgid "ERROR: Could not determine position!"
+msgstr "错误：无法确定位置！"
+
+#: ./teleport.lua
+msgid "Select Expedition Type"
+msgstr "选择远征类型"
+
+#: ./teleport.lua
+#, c-format
+msgid "%s (reward: %d tokens)"
+msgstr "%s（奖励：%d 枚代币）"
+
+#: ./teleport.lua
+msgid "Cancel"
+msgstr "取消"
+
+#: ./teleport.lua
+msgid "Warp cancelled."
+msgstr "跃迁已取消。"
+
+#: ./teleport.lua
+msgid "Select Starting Location"
+msgstr "选择起始位置"
+
+#: ./teleport.lua
+msgid " [No Catalyst]"
+msgstr " [无催化剂]"
+
+#: ./teleport.lua
+msgid " (requires catalyst)"
+msgstr " （需要催化剂）"
+
+#: ./teleport.lua
+msgid "The Labs Catalyst crumbles to dust as dimensional barriers part..."
+msgstr "随着维度屏障分开，实验室催化剂化为齑粉……"
+
+#: ./teleport.lua
+#, c-format
+msgid "Initiating %s to %s..."
+msgstr "正在启动前往 %s 的 %s……"
+
+#: ./teleport.lua
+msgid "Searching for suitable location..."
+msgstr "正在搜寻合适位置……"
+
+#: ./teleport.lua
+msgid "WARNING: Could not create a fresh expedition dimension. Aborting warp."
+msgstr "警告：无法创建新的远征维度。正在中止跃迁。"
+
+#: ./teleport.lua
+msgid "Your Labs Catalyst is returned."
+msgstr "你的实验室催化剂已退还。"
+
+#: ./teleport.lua
+msgid "WARNING: Could not find suitable terrain. Aborting warp."
+msgstr "警告：无法找到合适地形。正在中止跃迁。"
+
+#: ./teleport.lua
+#, c-format
+msgid "Your scouting reveals a %dx%d area around the landing zone."
+msgstr "你的侦察揭示了着陆区周围 %dx%d 的区域。"
+
+#: ./teleport.lua
+#, c-format
+msgid "You arrive at the %s!"
+msgstr "你抵达了%s！"
+
+#: ./teleport.lua
+msgid "Find the red room exit portal to return home before warp sickness kills you."
+msgstr "在跃迁病夺走你的生命之前，找到红色房间的撤离点传送门回家。"
+
+#: ./teleport.lua
+msgid "You are already home!"
+msgstr "你已经在家了！"
+
+#: ./teleport.lua
+msgid "ERROR: Home location not set!"
+msgstr "错误：尚未设置家园位置！"
+
+#: ./teleport.lua
+msgid "Return home?"
+msgstr "要回家吗？"
+
+#: ./teleport.lua
+msgid "Yes, return home"
+msgstr "是的，回家"
+
+#: ./teleport.lua
+msgid "No, stay"
+msgstr "不，留下"
+
+#: ./teleport.lua
+msgid "Only items you carry will return with you."
+msgstr "只有你随身携带的物品会随你返回。"
+
+#: ./teleport.lua
+msgid "Without a Vortex Token, only items you carry will return with you."
+msgstr "没有漩涡代币，只有你随身携带的物品会随你返回。"
+
+#: ./teleport.lua
+msgid "The Vortex Token crumbles as it pulls the room's contents into the warp!"
+msgstr "漩涡代币崩解了，将整个房间的物品一并卷入跃迁！"
+
+#: ./teleport.lua
+#, c-format
+msgid "You've returned home safely! Earned %d material tokens."
+msgstr "你已安全回家！获得 %d 枚材料代币。"
+
+#: ./teleport.lua
+msgid "=== RANK UP ==="
+msgstr "=== 军衔提升 ==="
+
+#: ./teleport.lua
+msgid "You have survived 20 expeditions and achieved Master rank!"
+msgstr "你已从 20 次远征中生还，晋升为大师！"
+
+#: ./teleport.lua
+msgid "New features and recipes may now be available."
+msgstr "现在可能已解锁新功能和配方。"
+
+#: ./teleport.lua
+msgid "You have survived 10 expeditions and achieved Adept rank!"
+msgstr "你已从 10 次远征中生还，晋升为熟练者！"
+
+#: ./teleport.lua
+#, c-format
+msgid "Stats: %d/%d raids completed successfully"
+msgstr "统计：成功完成 %d/%d 次突袭"
+
+#: ./teleport.lua
+msgid "Your belongings scatter as reality tears you away..."
+msgstr "现实将你强行撕离，你的随身物品四处散落……"
+
+#: ./teleport.lua
+#, c-format
+msgid "%d warped animal%s lost in the void..."
+msgstr "%d 只跃迁动物%s迷失在虚空中……"
+
+#: ./teleport.lua
+msgid "You respawn at home, naked and wounded!"
+msgstr "你在家中重生，赤身裸体且身负重伤！"
+
+#: ./terrain.json
+msgid "open air"
+msgstr "高空"
+
+#. ~ Description for open air
+#: ./terrain.json
+msgid "This is the edge of the island. A metaphysical border stops you from going over the edge yourself, but anything you drop here will be gone forever."
+msgstr "这里是浮空岛的边缘。一道超验屏障阻止你亲自越过边缘，但任何掉在这里的东西都会永远消失。"
+
+#: ./terrain.json
+msgid "warped rock"
+msgstr "跃迁岩"
+
+#. ~ Description for warped rock
+#: ./terrain.json
+msgid "A sparkly-black stone that's glassy smooth to the touch. Seems indestructible by normal means."
+msgstr "一种闪烁着微光的黑色石头，摸起来像玻璃一样光滑。似乎无法通过常规手段摧毁。"
+
+#: ./upgrades.lua
+msgid "Your resistance to the chaos of the warpstream increases. In every future expedition, you will be able to endure an additional warp pulse and stay earthside longer. (9 pulses)"
+msgstr "你对跃迁流混沌的抗性提升了。在未来的每次远征中，你都能多承受一次跃迁脉冲，在地表停留更久。（9 次脉冲）"
+
+#: ./upgrades.lua
+msgid "Your resistance to the chaos of the warpstream increases. In every future expedition, you will be able to endure an additional warp pulse and stay earthside longer. (10 pulses)"
+msgstr "你对跃迁流混沌的抗性提升了。在未来的每次远征中，你都能多承受一次跃迁脉冲，在地表停留更久。（10 次脉冲）"
+
+#: ./upgrades.lua
+msgid "Your resistance to the chaos of the warpstream increases. In every future expedition, you will be able to endure an additional warp pulse and stay earthside longer. (11 pulses)"
+msgstr "你对跃迁流混沌的抗性提升了。在未来的每次远征中，你都能多承受一次跃迁脉冲，在地表停留更久。（11 次脉冲）"
+
+#: ./upgrades.lua
+msgid "Your vision expands. A 3x3 area around your landing zone will be revealed on future expeditions."
+msgstr "你的视野拓宽了。在未来的远征中，着陆区周围 3x3 的区域将被揭示。"
+
+#: ./upgrades.lua
+msgid "Your foresight sharpens. A 5x5 area around your landing zone will be revealed on future expeditions."
+msgstr "你的先见更为敏锐。在未来的远征中，着陆区周围 5x5 的区域将被揭示。"
+
+#: ./upgrades.lua
+msgid "The paths multiply. Two return obelisks will now spawn per expedition, giving you more options to escape."
+msgstr "道路分岔倍增。现在每次远征都会生成两座返程跃迁方尖碑，为你提供更多撤离选择。"
+
+#: ./upgrades.lua
+msgid "Large Expeditions are now available at the warp obelisk. You will have double the grace period before warp sickness sets in."
+msgstr "现在可以在跃迁方尖碑选择“大型远征”。跃迁病发作前的宽限期将变为双倍。"
+
+#: ./upgrades.lua
+msgid "Extended Expeditions are now available. You will have triple the grace period for maximum exploration time."
+msgstr "“加长远征”现已解锁。宽限期将变为三倍，让你拥有最充裕的探索时间。"
+
+#: ./upgrades.lua
+msgid "Basement starts are now available at the warp obelisk. You can choose to begin expeditions in underground basements."
+msgstr "现在可以在跃迁方尖碑选择“地下室”起点。你可以选择在地下室内开始远征。"
+
+#: ./upgrades.lua
+msgid "Rooftop starts are now available at the warp obelisk. You can choose to begin expeditions on building rooftops."
+msgstr "现在可以在跃迁方尖碑选择“屋顶”起点。你可以选择在建筑屋顶上开始远征。"
+
+#: ./upgrades.lua
+msgid "Lab starts are now available at the warp obelisk. You can choose to begin expeditions in underground science labs. Be warned: you will need a Labs Catalyst each time, and you will start sealed inside!"
+msgstr "现在可以在跃迁方尖碑选择“实验室”起点。你可以选择在地下科学实验室中开始远征。警告：每次都需要消耗一个实验室催化剂，且开始时你会被封锁在内部！"
+
+#: ./upgrades.lua
+msgid "Scouting Clairvoyance I unlocked. You will see everything near you for 20 seconds when beginning an expedition."
+msgstr "已解锁“侦察洞察 I”。开始远征时，你将能看清周围的一切，持续 20 秒。"
+
+#: ./upgrades.lua
+msgid "Scouting Clairvoyance II unlocked. You will see everything near you for 60 seconds when beginning an expedition."
+msgstr "已解锁“侦察洞察 II”。开始远征时，你将能看清周围的一切，持续 60 秒。"
+
+#: ./upgrades.lua
+msgid "Expedition Missions unlocked. Every expedition now offers 1 randomly assigned bonus mission, which rewards warp shards on completion."
+msgstr "已解锁“远征任务”。现在每次远征都会提供 1 个随机分配的额外任务，完成后奖励跃迁碎片。"
+
+#: ./upgrades.lua
+msgid "Two Missions unlocked. Every expedition now offers 2 randomly assigned bonus missions."
+msgstr "已解锁“双任务”。现在每次远征都会提供 2 个随机分配的额外任务。"
+
+#: ./upgrades.lua
+msgid "Three Missions unlocked. Every expedition now offers 3 randomly assigned bonus missions."
+msgstr "已解锁“三任务”。现在每次远征都会提供 3 个随机分配的额外任务。"
+
+#: ./upgrades.lua
+msgid "Four Missions unlocked. Every expedition now offers 4 randomly assigned bonus missions."
+msgstr "已解锁“四任务”。现在每次远征都会提供 4 个随机分配的额外任务。"
+
+#: ./upgrades.lua
+msgid "Five Missions unlocked. Every expedition now offers 5 randomly assigned bonus missions."
+msgstr "已解锁“五任务”。现在每次远征都会提供 5 个随机分配的额外任务。"
+
+#: ./upgrades.lua
+msgid "Harder Missions unlocked. More challenging bonus missions with greater rewards are now available."
+msgstr "已解锁“更难的任务”。现在可以接到更具挑战性、奖励也更丰厚的额外任务。"
+
+#: ./upgrades.lua
+msgid "Hardest Missions unlocked. The most dangerous bonus missions with the greatest rewards are now available."
+msgstr "已解锁“最难的任务”。现在可以接到最危险、奖励也最丰厚的额外任务。"
+
+#: ./upgrades.lua
+msgid "Slaughter Missions unlocked. You will now receive a slaughter mission during each expedition, rewarding warp shards for killing specific types of enemies."
+msgstr "已解锁“屠戮任务”。现在每次远征都会接到一个屠戮任务，击杀指定类型的敌人可获得跃迁碎片奖励。"
+
+#: ./upgrades.lua
+msgid "Landing Flight unlocked. While under the warpcloak effect on landing, you gain the power of flight for 60 seconds."
+msgstr "已解锁“着陆飞行”。在着陆时处于跃迁斗篷效果期间，你将获得飞行能力，持续 60 秒。"
+
+#: ./upgrades.lua
+msgid "Your determination is proven! You have achieved the rank of Adept. Rank challenge complete!"
+msgstr "你的决心已得到证明！你晋升为熟练者。军衔挑战完成！"
+
+#: ./upgrades.lua
+msgid "Your mastery is proven! You have achieved the highest rank. Rank challenge complete!"
+msgstr "你的技艺已登峰造极！你晋升为最高军衔。军衔挑战完成！"
+
+#: ./upgrades.lua
+msgid "ERROR: Unknown upgrade key: "
+msgstr "错误：未知的升级键："
+
+#: ./upgrades.lua
+msgid "You have already unlocked this upgrade."
+msgstr "你已经解锁过此升级了。"
+
+#: ./upgrades.lua
+msgid "=== UPGRADE UNLOCKED ==="
+msgstr "=== 升级已解锁 ==="
+
+#: ./upgrades.lua
+msgid "You must unlock the previous tier of this upgrade first."
+msgstr "你必须先解锁此升级的前置等级。"
+
+#: ./upgrades.lua
+msgid "You need at least 10 successful expeditions to use this."
+msgstr "你需要至少完成 10 次成功的远征才能使用此物品。"
+
+#: ./upgrades.lua
+msgid "You need at least 20 successful expeditions to use this."
+msgstr "你需要至少完成 20 次成功的远征才能使用此物品。"
+
+#: ./vehicles.json
+msgid "warp raft"
+msgstr "跃迁筏"
+
+#: ./warp_sickness.lua
+msgid "Warp Disintegration"
+msgstr "跃迁解离"
+
+#: ./warp_sickness.lua
+msgid "Stable"
+msgstr "稳定"
+
+#: ./warp_sickness.lua
+msgid "CRITICAL"
+msgstr "危急"
+
+#: ./warp_sickness.lua
+msgid "<color_light_red>[Warp Pulse] WARNING: This is your last safe pulse! The next pulse will begin warp sickness.</color>"
+msgstr "<color_light_red>[跃迁脉冲] 警告：这是你最后一次安全脉冲！下一次脉冲将引发跃迁病。</color>"
+
+#: ./warp_sickness.lua
+msgid "[Press any key to continue]"
+msgstr "[按任意键继续]"
+
+#: ./warp_sickness.lua
+msgid ""
+"The next pulse will begin warp sickness.\n"
+"\n"
+msgstr ""
+"下一次脉冲将引发跃迁病。\n"
+"\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"WARNING: This is your last safe pulse!\n"
+msgstr ""
+"警告：这是你最后一次安全脉冲！\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"=== WARP PULSE ===\n"
+"\n"
+msgstr ""
+"=== 跃迁脉冲 ===\n"
+"\n"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid "<color_yellow>[Warp Pulse] The warp begins to tug at you... Safe pulses remaining: %d (~%d min).</color>"
+msgstr "<color_yellow>[跃迁脉冲] 跃迁开始拉扯着你……剩余安全脉冲：%d（约 %d 分钟）。</color>"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid ""
+"Time until sickness: ~%d minutes\n"
+"\n"
+msgstr ""
+"距离发病时间：约 %d 分钟\n"
+"\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"The warp begins to tug at you...\n"
+"\n"
+msgstr ""
+"跃迁开始拉扯着你……\n"
+"\n"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid "[Warp Pulse] You feel a faint tingling of warp energy. Safe pulses remaining: %d (~%d min)."
+msgstr "[跃迁脉冲] 你感到一阵轻微的跃迁能量刺痛。剩余安全脉冲：%d（约 %d 分钟）。"
+
+#: ./warp_sickness.lua
+msgid ""
+"You feel a faint tingling of warp energy.\n"
+"\n"
+msgstr ""
+"你感到一阵轻微的跃迁能量刺痛。\n"
+"\n"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid "<color_yellow>[Warp Pulse] %s (%d/6). -%d stats. %d pulses to disintegration.</color>"
+msgstr "<color_yellow>[跃迁脉冲] %s（%d/6）。全属性 -%d。距离解离还剩 %d 次脉冲。</color>"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid ""
+"Pulses until disintegration: %d\n"
+"\n"
+msgstr ""
+"距离解离还剩脉冲：%d\n"
+"\n"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid ""
+"Stats: -%d to all\n"
+msgstr ""
+"全属性：-%d\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"The warp begins to affect you.\n"
+msgstr ""
+"跃迁开始影响你了。\n"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid ""
+"STATUS: %s (Intensity %d/6)\n"
+"\n"
+msgstr ""
+"状态：%s（强度 %d/6）\n"
+"\n"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid "<color_light_red>[Warp Pulse] STATUS: %s (%d/6). -%d stats. %d pulses to disintegration.</color>"
+msgstr "<color_light_red>[跃迁脉冲] 状态：%s（%d/6）。全属性 -%d。距离解离还剩 %d 次脉冲。</color>"
+
+#: ./warp_sickness.lua
+msgid ""
+"Consider returning home soon.\n"
+"\n"
+msgstr ""
+"请考虑尽快回家。\n"
+"\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"The warp sickness grows stronger.\n"
+msgstr ""
+"跃迁病愈发严重了。\n"
+
+#: ./warp_sickness.lua
+#, c-format
+msgid "<color_red>[Warp Pulse] %s (%d/6). -%d stats. %d pulses to disintegration!</color>"
+msgstr "<color_red>[跃迁脉冲] %s（%d/6）。全属性 -%d。距离解离还剩 %d 次脉冲！</color>"
+
+#: ./warp_sickness.lua
+msgid ""
+"You MUST return home soon!\n"
+"\n"
+msgstr ""
+"你必须尽快回家！\n"
+"\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"Your body is failing!\n"
+msgstr ""
+"你的身体正在崩溃！\n"
+
+#: ./warp_sickness.lua
+msgid "<color_red>[Warp Pulse] !!! WARP DISINTEGRATION !!! You are being unmade!</color>"
+msgstr "<color_red>[跃迁脉冲] !!! 跃迁解离 !!! 你正在被瓦解！</color>"
+
+#: ./warp_sickness.lua
+msgid ""
+"GET TO THE EXIT IMMEDIATELY!\n"
+"\n"
+msgstr ""
+"立即前往撤离点！\n"
+"\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"Your body is coming apart at the seams!\n"
+msgstr ""
+"你的身体正在分崩离析！\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"Your skin tears like tissue paper with every movement.\n"
+msgstr ""
+"每移动一步，你的皮肤都像薄纸一样撕裂。\n"
+
+#: ./warp_sickness.lua
+msgid ""
+"!!! WARP DISINTEGRATION !!!\n"
+"\n"
+msgstr ""
+"!!! 跃迁解离 !!!\n"
+"\n"
